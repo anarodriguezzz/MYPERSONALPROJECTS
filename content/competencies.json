@@ -1,0 +1,119 @@
+{
+  "headingEs": "Competencias",
+  "headingEn": "Skills",
+  "leadEs": "Estudio 3.º de Diseño de Productos Interactivos en La Salle. Mi formación combina creación visual, audiovisual, 3D y programación, con interés por el diseño de interfaces.",
+  "leadEn": "I’m a third-year Interactive Product Design student at La Salle. My studies combine visual creation, audiovisual work, 3D and programming, with an interest in interface design.",
+  "groups": [
+    {
+      "id": "visual-design",
+      "headingEs": "Diseño visual e interfaces",
+      "headingEn": "Visual and interface design",
+      "paragraphsEs": [
+        "Trabajo con fotografía, diseño gráfico y editorial, explorando la composición, el color y la coherencia visual. Utilizo Figma para diseñar interfaces y crear prototipos, y Photoshop e Illustrator para desarrollar piezas gráficas."
+      ],
+      "paragraphsEn": [
+        "I work with photography, graphic and editorial design, exploring composition, colour and visual consistency. I use Figma to design interfaces and create prototypes, and Photoshop and Illustrator to develop graphic pieces."
+      ],
+      "tools": [
+        "Figma",
+        "Adobe Photoshop",
+        "Adobe Illustrator"
+      ]
+    },
+    {
+      "id": "audiovisual",
+      "headingEs": "Producción y edición audiovisual",
+      "headingEn": "Audiovisual production and editing",
+      "paragraphsEs": [
+        "Grabo y edito vídeo para contar historias y adaptar un mensaje a distintos formatos. He realizado ejercicios de videoclip, piezas promocionales y resúmenes documentales, además de vídeos personales sobre viajes y momentos cotidianos, explorando el ritmo de montaje y la relación entre imagen y sonido."
+      ],
+      "paragraphsEn": [
+        "I record and edit video to tell stories and adapt a message to different formats. I’ve completed music video exercises, promotional pieces and documentary summaries, alongside personal videos about travels and everyday moments, exploring editing rhythm and the relationship between image and sound."
+      ],
+      "tools": [
+        "Adobe Premiere Pro",
+        "DaVinci Resolve"
+      ]
+    },
+    {
+      "id": "modelling-animation",
+      "headingEs": "Modelado y animación",
+      "headingEn": "Modelling and animation",
+      "paragraphsEs": [
+        "Exploro el modelado 3D, la escultura digital y el diseño de personajes, así como los fundamentos de movimiento y animación de objetos. También trabajo con motion graphics para comunicar conceptos y experimentar con distintas maneras de dar vida a una idea."
+      ],
+      "paragraphsEn": [
+        "I explore 3D modelling, digital sculpting and character design, as well as the fundamentals of movement and object animation. I also work with motion graphics to communicate concepts and experiment with different ways of bringing an idea to life."
+      ],
+      "tools": [
+        "ZBrush",
+        "Autodesk Maya",
+        "Adobe After Effects"
+      ]
+    },
+    {
+      "id": "interactive-design",
+      "headingEs": "Programación y diseño interactivo",
+      "headingEn": "Programming and interactive design",
+      "paragraphsEs": [
+        "Exploro los fundamentos de programación con Java y C y la estructura de páginas web con HTML. Me interesa conectar la lógica de los productos digitales con su diseño visual y seguir desarrollando mis habilidades a través de proyectos interactivos."
+      ],
+      "paragraphsEn": [
+        "I explore programming fundamentals with Java and C, and the structure of web pages with HTML. I’m interested in connecting the logic of digital products with their visual design and continuing to develop my skills through interactive projects."
+      ],
+      "tools": [
+        "Java",
+        "C",
+        "HTML"
+      ]
+    }
+  ],
+  "process": {
+    "headingEs": "Cómo me gusta trabajar",
+    "headingEn": "How I like to work",
+    "leadEs": "La curiosidad, la experimentación y la atención a los detalles orientan mi forma de crear.",
+    "leadEn": "Curiosity, experimentation and attention to detail guide the way I create.",
+    "steps": [
+      {
+        "id": "understand",
+        "headingEs": "Entender la idea",
+        "headingEn": "Understand the idea",
+        "paragraphEs": "Me pregunto qué quiero contar, qué emoción o concepto busco transmitir y qué formato puede ayudarme a expresarlo.",
+        "paragraphEn": "I ask myself what I want to communicate, which emotion or concept I want to convey, and which format could help me express it."
+      },
+      {
+        "id": "explore",
+        "headingEs": "Explorar posibilidades",
+        "headingEn": "Explore possibilities",
+        "paragraphEs": "Pruebo técnicas, estilos y herramientas. Me gusta experimentar y descubrir qué puede aportar cada disciplina a la idea inicial.",
+        "paragraphEn": "I try out techniques, styles and tools. I enjoy experimenting and discovering what each discipline can bring to the initial idea."
+      },
+      {
+        "id": "create",
+        "headingEs": "Dar forma",
+        "headingEn": "Give it form",
+        "paragraphEs": "Convierto la idea en una pieza concreta: una serie de fotografías, un montaje, una animación o un proyecto digital. Busco coherencia entre el contenido y su expresión visual.",
+        "paragraphEn": "I turn the idea into something tangible: a photo series, an edit, an animation or a digital project. I look for consistency between the content and its visual expression."
+      },
+      {
+        "id": "review",
+        "headingEs": "Revisar y aprender",
+        "headingEn": "Review and learn",
+        "paragraphEs": "Reviso el resultado, presto atención a los detalles y valoro qué puedo mejorar. Me interesa intercambiar ideas y aplicar lo aprendido al siguiente proyecto.",
+        "paragraphEn": "I review the result, pay attention to the details and consider what I could improve. I value exchanging ideas and applying what I learn to the next project."
+      }
+    ]
+  },
+  "development": {
+    "headingEs": "En desarrollo",
+    "headingEn": "Continuing to grow",
+    "paragraphsEs": [
+      "Mi formación está en curso y quiero seguir ganando experiencia práctica. Me interesa profundizar en el diseño interactivo y la programación, al tiempo que desarrollo mi trabajo audiovisual y visual.",
+      "No quiero limitar mi perfil a una sola disciplina. Busco oportunidades para colaborar, aprender de otras perspectivas y descubrir cómo combinar mis habilidades en proyectos nuevos."
+    ],
+    "paragraphsEn": [
+      "My studies are ongoing, and I want to keep gaining practical experience. I’m interested in developing my understanding of interactive design and programming while continuing to grow my audiovisual and visual work.",
+      "I don’t want to limit my practice to a single discipline. I’m looking for opportunities to collaborate, learn from other perspectives and discover how to combine my skills in new projects."
+    ]
+  }
+}

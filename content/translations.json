@@ -1,0 +1,158 @@
+{
+  "projects": {
+    "material-girl": {
+      "paragraphsEs": [
+        "Como parte de mi asignatura de Multimedia de A-Level, desarrollé una artista desde cero, creando su identidad, su estilo visual y sus materiales promocionales. Creé a Honey, una artista musical ficticia, y di vida a su concepto mediante un videoclip y una portada de revista acompañada de un reportaje de dos páginas. Este proyecto me permitió explorar la creación de marca de una artista, la narrativa visual, la producción de videoclips y el diseño editorial, combinando distintas disciplinas creativas para construir una identidad artística coherente y distintiva."
+      ],
+      "subtitleEs": "Una identidad musical imaginada, del videoclip al diseño editorial.",
+      "subtitleEn": "An imagined music identity, from music video to editorial design.",
+      "categories": [
+        "audiovisual",
+        "design"
+      ],
+      "categoryEs": "Audiovisual y diseño editorial",
+      "categoryEn": "Audiovisual & editorial design",
+      "tools": [],
+      "contextEs": "A-Level",
+      "contextEn": "A-Level"
+    },
+    "maternidad": {
+      "paragraphsEs": [
+        "Este proyecto fotográfico explora las inseguridades emocionales y físicas que experimenta una madre y cómo pueden influir silenciosamente en su hija. A través de una serie de imágenes, el proyecto examina la transmisión de inseguridades entre generaciones y las formas sutiles en las que la relación de una madre consigo misma puede moldear la percepción que su hija tiene de su propia identidad.",
+        "La decisión de trabajar en blanco y negro no fue puramente estética; fue una elección deliberada para reforzar la profundidad emocional del proyecto. Al eliminar el color, la atención se centra en las emociones, los gestos y la atmósfera de cada imagen. La paleta monocromática evoca recuerdos y sentimientos no expresados, a la vez que acentúa la sensación de vacío, la contención emocional y la desconexión interior que experimenta la madre."
+      ],
+      "subtitleEs": "Una mirada a las inseguridades que se transmiten entre generaciones.",
+      "subtitleEn": "A look at the insecurities passed from one generation to the next.",
+      "categories": [
+        "photography"
+      ],
+      "categoryEs": "Fotografía",
+      "categoryEn": "Photography",
+      "tools": [],
+      "contextEs": null,
+      "contextEn": null
+    },
+    "verano": {
+      "paragraphsEs": [
+        "Me encanta capturar a las personas que quiero y los pequeños momentos que hacen que la vida sea especial. Llevo mi Canon IXUS rosa de 2013 a todas partes y fotografío a mis amigos, momentos cotidianos y recuerdos que nunca quiero olvidar. Siempre me ha gustado hacer vídeos de mis veranos y mis viajes, guardando pequeños fragmentos de mi vida que pueda volver a ver años después. Estos son algunos de mis recuerdos favoritos."
+      ],
+      "subtitleEs": "Personas, viajes y pequeños momentos que quiero recordar.",
+      "subtitleEn": "People, travels and little moments I want to remember.",
+      "categories": [
+        "photography",
+        "audiovisual"
+      ],
+      "categoryEs": "Fotografía y vídeo personal",
+      "categoryEn": "Personal photography & video",
+      "tools": [
+        "Canon IXUS (2013)"
+      ],
+      "contextEs": "Personal",
+      "contextEn": "Personal"
+    },
+    "3d-animation": {
+      "paragraphsEs": [
+        "Una selección de proyectos universitarios centrados en la animación 3D y la escultura digital, desarrollados con ZBrush. Estos proyectos me permitieron explorar técnicas de modelado 3D, diseño de personajes y desarrollo de formas digitales."
+      ],
+      "subtitleEs": "Personajes, formas y escultura digital en ZBrush.",
+      "subtitleEn": "Characters, forms and digital sculpting in ZBrush.",
+      "categories": [
+        "3d"
+      ],
+      "categoryEs": "Modelado 3D",
+      "categoryEn": "3D modelling",
+      "tools": [
+        "ZBrush"
+      ],
+      "contextEs": "Universidad",
+      "contextEn": "University"
+    },
+    "snake": {
+      "paragraphsEs": [
+        "Como parte de un proyecto universitario, creamos una pieza de videomapping inspirada en el clásico juego para móviles Snake, reinterpretado a través de los principios visuales del movimiento Bauhaus. La animación final se adaptó a la arquitectura de una de las fachadas de la universidad y se proyectó sobre el edificio. Este proyecto combinó animación, diseño gráfico y composición espacial. Aquí se presentan el vídeo final, la proyección y una selección de imágenes que documentan el proceso creativo."
+      ],
+      "subtitleEs": "Snake y la Bauhaus se encuentran sobre una fachada.",
+      "subtitleEn": "Snake meets the Bauhaus on a building's facade.",
+      "categories": [
+        "motion",
+        "design"
+      ],
+      "categoryEs": "Videomapping",
+      "categoryEn": "Video mapping",
+      "tools": [],
+      "contextEs": "Universidad",
+      "contextEn": "University"
+    },
+    "motion-graphics": {
+      "paragraphsEs": [
+        "Una selección de proyectos desarrollados con Adobe After Effects que muestra mi evolución desde mis primeros experimentos con animación y motion graphics (la abeja) hasta mi trabajo más reciente: un vídeo educativo pensado para explicar conceptos a los niños de forma clara y atractiva. Aunque puede que no sean mis trabajos más logrados, creo que es importante mostrar el proceso de aprendizaje, los avances que he hecho y cómo se han desarrollado mis habilidades con el tiempo."
+      ],
+      "subtitleEs": "Del primer experimento de animación al vídeo educativo.",
+      "subtitleEn": "From a first animation experiment to an educational video.",
+      "categories": [
+        "motion"
+      ],
+      "categoryEs": "Motion graphics",
+      "categoryEn": "Motion graphics",
+      "tools": [
+        "Adobe After Effects"
+      ],
+      "contextEs": null,
+      "contextEn": null
+    },
+    "3d-animation-1": {
+      "paragraphsEs": [
+        "Una selección de proyectos básicos de animación 3D creados con Autodesk Maya, con los que exploro técnicas fundamentales de animación y desarrollo mis habilidades en movimiento 3D y animación de objetos."
+      ],
+      "subtitleEs": "Exploraciones de movimiento y animación de objetos en Maya.",
+      "subtitleEn": "Explorations of movement and object animation in Maya.",
+      "categories": [
+        "3d",
+        "motion"
+      ],
+      "categoryEs": "Animación 3D",
+      "categoryEn": "3D animation",
+      "tools": [
+        "Autodesk Maya"
+      ],
+      "contextEs": null,
+      "contextEn": null
+    },
+    "audiovisual-production": {
+      "paragraphsEs": [
+        "En esta asignatura universitaria trabajamos con Adobe Premiere Pro para desarrollar nuestras habilidades de edición audiovisual mediante distintos ejercicios prácticos. A lo largo del curso exploramos diferentes formatos y técnicas de montaje, aprendiendo a adaptar las imágenes, el ritmo y la narrativa a los objetivos específicos de cada proyecto."
+      ],
+      "subtitleEs": "Distintos formatos, ritmos e historias a través del montaje.",
+      "subtitleEn": "Different formats, rhythms and stories through editing.",
+      "categories": [
+        "audiovisual"
+      ],
+      "categoryEs": "Montaje audiovisual",
+      "categoryEn": "Audiovisual editing",
+      "tools": [
+        "Adobe Premiere Pro"
+      ],
+      "contextEs": "Universidad",
+      "contextEn": "University"
+    }
+  },
+  "about": {
+    "paragraphsEs": [
+      "Soy estudiante de 3.º de Diseño de Productos Interactivos en La Salle y tengo un gran interés por la producción audiovisual, la fotografía, la edición de vídeo y la narrativa visual. Me apasiona crear contenido visual, capturar momentos y explorar distintas maneras de comunicar ideas y emociones a través de imágenes estáticas y en movimiento.",
+      "A lo largo de la carrera he tenido la oportunidad de trabajar en una amplia variedad de disciplinas creativas, como la grabación de vídeo, la edición y la posproducción, la fotografía, el diseño gráfico, el modelado 3D, la animación y la programación. Estas experiencias me han permitido explorar diferentes herramientas, técnicas y procesos creativos, descubrir nuevos intereses y desarrollar una manera versátil de abordar la creación visual. He trabajado con programas como Adobe Premiere Pro, After Effects, Photoshop, Illustrator, DaVinci Resolve, ZBrush y Maya, además de explorar la programación mediante proyectos interactivos y digitales.",
+      "Lo que más disfruto es la oportunidad de experimentar, aprender y descubrir nuevas formas de crear. Soy curiosa por naturaleza y siempre me interesa probar nuevas técnicas, explorar distintos estilos y salir de mi zona de confort. Tanto si estoy editando un vídeo como haciendo fotografías, creando una animación o desarrollando un proyecto interactivo, disfruto del proceso de convertir una idea en algo tangible. Creo que cada proyecto, independientemente de su escala o de su resultado, es una oportunidad para aprender algo nuevo, mejorar mis habilidades y abordar futuros trabajos desde una perspectiva diferente.",
+      "La fotografía y el vídeo también ocupan un lugar importante en mi vida personal. Me encanta documentar a las personas que me rodean, los momentos cotidianos, los viajes y las experiencias que quiero recordar. Para mí, la creación audiovisual no consiste solo en el resultado final, sino también en capturar emociones, contar historias y conservar momentos que, de otro modo, podrían olvidarse. Esta perspectiva personal influye en mi manera de ver y crear contenido visual.",
+      "Me considero una persona creativa, organizada y adaptable, que disfruta trabajando tanto de forma independiente como en equipo. Valoro la colaboración, el intercambio de ideas y aprender de personas con distintas perspectivas. Soy detallista, tengo motivación y siempre estoy dispuesta a asumir nuevos retos, especialmente cuando me permiten explorar algo desconocido.",
+      "Actualmente busco oportunidades para seguir aprendiendo, adquirir experiencia práctica y descubrir nuevas áreas dentro de las industrias audiovisuales y creativas. No quiero limitarme a una sola disciplina: quiero seguir experimentando, combinar distintas habilidades y encontrar nuevas formas de dar vida a las ideas. Veo cada proyecto nuevo como una oportunidad para crecer creativa y profesionalmente, ponerme a prueba y descubrir lo que soy capaz de crear."
+    ]
+  },
+  "captionsEs": {
+    "MufcF_GCfLg": "Este es el vídeo final proyectado sobre la fachada de la universidad, donde tuvimos la oportunidad de presentar nuestro trabajo ante amigos y compañeros de estudios.",
+    "2fJRqMxRBGA": "Vídeo final proyectado sobre la fachada del edificio, con el audio que lo acompaña.",
+    "SDsn9gypLG_": "En este ejercicio nos pidieron montar una selección de imágenes que nos habían proporcionado para ajustarlas al ritmo de una pieza musical. El objetivo era crear una secuencia dinámica coordinando cuidadosamente los cortes con la música.",
+    "4ywRqLXdd43": "En este ejercicio nos pidieron crear un videoclip para Cien Gaviotas, de Duncan Dhu, utilizando la secuencia musical final de Shrek. El objetivo era sincronizar las imágenes con la canción y crear un montaje coherente que se ajustara a su ritmo.",
+    "2DqQkLxjrUy": "En este ejercicio nos pidieron crear un vídeo de 50 segundos que promocionara la ciudad entre un público turístico específico. Teníamos que obtener todas las imágenes de internet, sin grabar nada por nuestra cuenta.",
+    "NTbn2Ju2TE-": "En este ejercicio nos pidieron crear un vídeo promocional de las series que MOVISTAR+ ofrecería durante la temporada de invierno. Teníamos que combinar las imágenes proporcionadas en una promoción atractiva que captara la atención de posibles espectadores.",
+    "EyGiy-fmMDY": "En este ejercicio nos pidieron crear un resumen de 30 segundos del documental L'Equip Petit. Teníamos que seleccionar los planos que mejor transmitieran la esencia de la historia, utilizando únicamente las imágenes proporcionadas en clase."
+  }
+}

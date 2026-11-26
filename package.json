@@ -1,0 +1,15 @@
+{
+  "name": "ana-rodriguez-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio de Ana Rodríguez Piqueras. HTML, CSS y JavaScript, sin dependencias.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

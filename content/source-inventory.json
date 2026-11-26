@@ -1,0 +1,2429 @@
+{
+  "source": "https://anarodriguezpiqu.myportfolio.com/",
+  "owner": "Ana Rodríguez Piqueras",
+  "language": "en",
+  "palette": {
+    "background": "#DAE6E6",
+    "teal": "#1E6470"
+  },
+  "projects": [
+    {
+      "slug": "material-girl",
+      "source": "https://anarodriguezpiqu.myportfolio.com/material-girl",
+      "title": "MATERIAL GIRL",
+      "year": 2022,
+      "paragraphs": [
+        "As part of my A-Level Multimedia course, I developed an artist from scratch, creating her identity, visual style, and promotional materials. I created Honey, a fictional music artist, and brought her concept to life through a music video, magazine cover followed by a two-page feature. This project allowed me to explore artist branding, visual storytelling, music video production, and editorial design, combining different creative disciplines to build a cohesive and distinctive artistic identity."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e7c7b349-ab2f-4fc8-aa08-fce944ca241a_rwc_524x246x1804x1410x1920.jpg?h=233638c8a23efe9ebf39417997c3aeb6",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e7c7b349-ab2f-4fc8-aa08-fce944ca241a_rwc_524x246x1804x1410x1804.jpg?h=cac19729dc4d58830faea72a0374d268",
+        "local": "assets/material-girl-cover-01.webp",
+        "alt": "",
+        "width": 1804,
+        "height": 1410,
+        "bytes": 385428,
+        "thumbnail": "assets/material-girl-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/57732bfd-07fd-4002-acd1-8a5dac5150ce_rwc_627x0x5116x4000x1920.JPG?h=9002eb952eeb765919902f39e71c59be",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/57732bfd-07fd-4002-acd1-8a5dac5150ce_rwc_627x0x5116x4000x5116.JPG?h=516947454fad6a2c70f3bfb3d389aa8c",
+          "local": "assets/material-girl-cover-02.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1501,
+          "bytes": 304614,
+          "thumbnail": "assets/material-girl-cover-02-thumb.webp"
+        }
+      ],
+      "images": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a745c8c7-a01c-4f16-af2f-110c65e478b0_rw_1920.jpg?h=73a09d0d8f4d6f12f18eefad89d94f70",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a745c8c7-a01c-4f16-af2f-110c65e478b0_rw_3840.jpg?h=652021a5d7c0cfabd1f5be70f01ee239",
+          "local": "assets/material-girl-01.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1007,
+          "bytes": 244158
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d552184-a1a7-4a82-a1c5-223c926fe4b1_rw_1920.JPG?h=920b659d0804d045cfccebd0d3dc78ab",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d552184-a1a7-4a82-a1c5-223c926fe4b1_rw_3840.JPG?h=af45c13396f6790ecb8f3c9684e530d5",
+          "local": "assets/material-girl-02.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 130764
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/30aad661-5e5a-447e-b133-ed3174a73424_rw_1920.JPG?h=6bf2395cb813b1d02eb19d4db5dffa14",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/30aad661-5e5a-447e-b133-ed3174a73424_rw_3840.JPG?h=577cef6690e16bcfc82e7e28b2dc296d",
+          "local": "assets/material-girl-03.webp",
+          "alt": "",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 125938
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6d1fd3b4-4d42-4672-bf13-29e656a890d6_rw_1920.JPG?h=5e179da188e30cb0984df6d2a1b01f38",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6d1fd3b4-4d42-4672-bf13-29e656a890d6_rw_3840.JPG?h=27245ac7d6200c7ccd4e8b3ab1974a38",
+          "local": "assets/material-girl-04.webp",
+          "alt": "",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 122018
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/72e67561-d845-4f35-8dac-e6c1f9b2da5d_rw_1920.JPG?h=71c9bc1bda9cb2d6f37b7d077326535e",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/72e67561-d845-4f35-8dac-e6c1f9b2da5d_rw_3840.JPG?h=e3da13d21345780aa25747a3a583bc87",
+          "local": "assets/material-girl-05.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 269540
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/2f1602f5-72e4-424e-8806-8ac5b2fd570d_rw_1920.JPG?h=563b598998a59cede2358adf7caf0fff",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/2f1602f5-72e4-424e-8806-8ac5b2fd570d_rw_3840.JPG?h=548fc460663040716028d0bccdce7d4b",
+          "local": "assets/material-girl-06.webp",
+          "alt": "",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 162526
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4227b48-e838-485c-a5d2-51a8778edf34_rw_1920.JPG?h=19e3be146de4dbc4ad5381717ae8cf56",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4227b48-e838-485c-a5d2-51a8778edf34_rw_3840.JPG?h=26e154a9e63d4395192c280a6601e435",
+          "local": "assets/material-girl-07.webp",
+          "alt": "",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 234170
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6b7c4c90-342b-4b2d-b4ad-c8aab2a64deb_rw_1920.JPG?h=9dd4cffb7be2eba0314cfc7e533d1f30",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6b7c4c90-342b-4b2d-b4ad-c8aab2a64deb_rw_3840.JPG?h=35d53bd5e6777f39ff3d3d94a0a9edfa",
+          "local": "assets/material-girl-08.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 153904
+        }
+      ],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/QB-bNFaScVJ/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "QB-bNFaScVJ",
+          "duration": 187,
+          "poster": "assets/material-girl-video-01.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "As part of my A-Level Multimedia course, I developed an artist from scratch, creating her identity, visual style, and promotional materials. I created Honey, a fictional music artist, and brought her concept to life through a music video, magazine cover followed by a two-page feature. This project allowed me to explore artist branding, visual storytelling, music video production, and editorial design, combining different creative disciplines to build a cohesive and distinctive artistic identity."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/QB-bNFaScVJ/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "QB-bNFaScVJ",
+            "duration": 187,
+            "poster": "assets/material-girl-video-01.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a745c8c7-a01c-4f16-af2f-110c65e478b0_rw_1920.jpg?h=73a09d0d8f4d6f12f18eefad89d94f70",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a745c8c7-a01c-4f16-af2f-110c65e478b0_rw_3840.jpg?h=652021a5d7c0cfabd1f5be70f01ee239",
+            "local": "assets/material-girl-01.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1007,
+            "bytes": 244158
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d552184-a1a7-4a82-a1c5-223c926fe4b1_rw_1920.JPG?h=920b659d0804d045cfccebd0d3dc78ab",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d552184-a1a7-4a82-a1c5-223c926fe4b1_rw_3840.JPG?h=af45c13396f6790ecb8f3c9684e530d5",
+            "local": "assets/material-girl-02.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1280,
+            "bytes": 130764
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/30aad661-5e5a-447e-b133-ed3174a73424_rw_1920.JPG?h=6bf2395cb813b1d02eb19d4db5dffa14",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/30aad661-5e5a-447e-b133-ed3174a73424_rw_3840.JPG?h=577cef6690e16bcfc82e7e28b2dc296d",
+            "local": "assets/material-girl-03.webp",
+            "alt": "",
+            "width": 1280,
+            "height": 1920,
+            "bytes": 125938
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6d1fd3b4-4d42-4672-bf13-29e656a890d6_rw_1920.JPG?h=5e179da188e30cb0984df6d2a1b01f38",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6d1fd3b4-4d42-4672-bf13-29e656a890d6_rw_3840.JPG?h=27245ac7d6200c7ccd4e8b3ab1974a38",
+            "local": "assets/material-girl-04.webp",
+            "alt": "",
+            "width": 1280,
+            "height": 1920,
+            "bytes": 122018
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/72e67561-d845-4f35-8dac-e6c1f9b2da5d_rw_1920.JPG?h=71c9bc1bda9cb2d6f37b7d077326535e",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/72e67561-d845-4f35-8dac-e6c1f9b2da5d_rw_3840.JPG?h=e3da13d21345780aa25747a3a583bc87",
+            "local": "assets/material-girl-05.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1280,
+            "bytes": 269540
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/2f1602f5-72e4-424e-8806-8ac5b2fd570d_rw_1920.JPG?h=563b598998a59cede2358adf7caf0fff",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/2f1602f5-72e4-424e-8806-8ac5b2fd570d_rw_3840.JPG?h=548fc460663040716028d0bccdce7d4b",
+            "local": "assets/material-girl-06.webp",
+            "alt": "",
+            "width": 1280,
+            "height": 1920,
+            "bytes": 162526
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4227b48-e838-485c-a5d2-51a8778edf34_rw_1920.JPG?h=19e3be146de4dbc4ad5381717ae8cf56",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4227b48-e838-485c-a5d2-51a8778edf34_rw_3840.JPG?h=26e154a9e63d4395192c280a6601e435",
+            "local": "assets/material-girl-07.webp",
+            "alt": "",
+            "width": 1280,
+            "height": 1920,
+            "bytes": 234170
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6b7c4c90-342b-4b2d-b4ad-c8aab2a64deb_rw_1920.JPG?h=9dd4cffb7be2eba0314cfc7e533d1f30",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6b7c4c90-342b-4b2d-b4ad-c8aab2a64deb_rw_3840.JPG?h=35d53bd5e6777f39ff3d3d94a0a9edfa",
+            "local": "assets/material-girl-08.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1280,
+            "bytes": 153904
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "maternidad",
+      "source": "https://anarodriguezpiqu.myportfolio.com/maternidad",
+      "title": "MUM",
+      "year": 2025,
+      "paragraphs": [
+        "This photography project explores the emotional and physical insecurities experienced by a mother and how they can silently influence her daughter. Through a series of images, the project examines the transmission of insecurities across generations and the subtle ways in which a parent's relationship with herself can shape her child's perception of her own identity.",
+        "The decision to work in black and white was not purely aesthetic; it was an intentional choice to reinforce the project's emotional depth. By removing colour, the focus shifts to emotions, gestures, and the atmosphere of each image. The monochromatic palette evokes memories and unspoken feelings, while emphasising the sense of emptiness, emotional restraint, and inner disconnection experienced by the mother."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ef8d51c1-f13b-4671-9b3c-cce046dbbb89_rwc_132x0x1537x1202x1537.png?h=ae3350e6bd79e5b49ffd6f0d497bffd8",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ef8d51c1-f13b-4671-9b3c-cce046dbbb89_rwc_132x0x1537x1202x1537.png?h=ae3350e6bd79e5b49ffd6f0d497bffd8",
+        "local": "assets/maternidad-cover-01.webp",
+        "alt": "",
+        "width": 1537,
+        "height": 1202,
+        "bytes": 59880,
+        "thumbnail": "assets/maternidad-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/318449db-c49b-4cd9-b128-aa26b01e15ec_rwc_63x0x1540x1204x1540.png?h=7b691f0914b6f8b598c104b99c1d52e4",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/318449db-c49b-4cd9-b128-aa26b01e15ec_rwc_63x0x1540x1204x1540.png?h=7b691f0914b6f8b598c104b99c1d52e4",
+          "local": "assets/maternidad-cover-02.webp",
+          "alt": "",
+          "width": 1540,
+          "height": 1204,
+          "bytes": 52720,
+          "thumbnail": "assets/maternidad-cover-02-thumb.webp"
+        }
+      ],
+      "images": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/008c234c-40bc-40f4-81f8-6d433373f339_rw_1920.png?h=fcf5abd9f8a80338fb38ae53f87441de",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/008c234c-40bc-40f4-81f8-6d433373f339_rw_1920.png?h=fcf5abd9f8a80338fb38ae53f87441de",
+          "local": "assets/maternidad-01.webp",
+          "alt": "",
+          "width": 1808,
+          "height": 1204,
+          "bytes": 52824
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d760e82d-fd00-4129-b8f3-abfc3c4b7a85_rw_1920.png?h=20dcdc354302bc9df627e887b247d228",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d760e82d-fd00-4129-b8f3-abfc3c4b7a85_rw_1920.png?h=20dcdc354302bc9df627e887b247d228",
+          "local": "assets/maternidad-02.webp",
+          "alt": "",
+          "width": 1806,
+          "height": 1202,
+          "bytes": 66354
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/cf0c1426-1c17-4f22-9fbb-17a9fd664606_rw_1920.png?h=a80400016fba4e357234002af1e8505c",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/cf0c1426-1c17-4f22-9fbb-17a9fd664606_rw_1920.png?h=a80400016fba4e357234002af1e8505c",
+          "local": "assets/maternidad-03.webp",
+          "alt": "",
+          "width": 1810,
+          "height": 1202,
+          "bytes": 110652
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/b90f8c45-e5d7-4191-8a3a-b38ccb2b2a32_rw_1920.png?h=6b2eb28f9d290f4796bc7e8e5c864349",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/b90f8c45-e5d7-4191-8a3a-b38ccb2b2a32_rw_1920.png?h=6b2eb28f9d290f4796bc7e8e5c864349",
+          "local": "assets/maternidad-04.webp",
+          "alt": "",
+          "width": 1812,
+          "height": 1202,
+          "bytes": 178006
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/072446e9-f1e3-456e-ba40-2366dfcdede0_rw_1920.png?h=64906e0d39090e7d53993c7beeef6b2c",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/072446e9-f1e3-456e-ba40-2366dfcdede0_rw_1920.png?h=64906e0d39090e7d53993c7beeef6b2c",
+          "local": "assets/maternidad-05.webp",
+          "alt": "",
+          "width": 1808,
+          "height": 1202,
+          "bytes": 101562
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c34e576e-46e4-404b-880c-ef7ce190195a_rw_1920.png?h=b0f37293620bd092b6c98f3aaad01086",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c34e576e-46e4-404b-880c-ef7ce190195a_rw_1920.png?h=b0f37293620bd092b6c98f3aaad01086",
+          "local": "assets/maternidad-06.webp",
+          "alt": "",
+          "width": 1810,
+          "height": 1206,
+          "bytes": 86714
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bde46f04-ccfd-45ef-b700-4f3cfa7b1c13_rw_1920.png?h=40e4466a2613ec218d7b337fb4ca6720",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bde46f04-ccfd-45ef-b700-4f3cfa7b1c13_rw_1920.png?h=40e4466a2613ec218d7b337fb4ca6720",
+          "local": "assets/maternidad-07.webp",
+          "alt": "",
+          "width": 1810,
+          "height": 1204,
+          "bytes": 101888
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c7ba4915-b843-4e6b-90e9-298dd0cd9926_rw_1920.png?h=a350c2113552fa650a680b4bfbdb4d13",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c7ba4915-b843-4e6b-90e9-298dd0cd9926_rw_1920.png?h=a350c2113552fa650a680b4bfbdb4d13",
+          "local": "assets/maternidad-08.webp",
+          "alt": "",
+          "width": 1810,
+          "height": 1202,
+          "bytes": 143060
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0d975d0e-02b7-4f6c-b4b8-3b6b912f45a5_rw_1920.png?h=534e937504876cbce60ce9e9de435e83",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0d975d0e-02b7-4f6c-b4b8-3b6b912f45a5_rw_1920.png?h=534e937504876cbce60ce9e9de435e83",
+          "local": "assets/maternidad-09.webp",
+          "alt": "",
+          "width": 1812,
+          "height": 1204,
+          "bytes": 119312
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d4221bd9-af12-4110-950d-298e5319b036_rw_1920.png?h=143c8dc5433a63eab917206c6f291936",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d4221bd9-af12-4110-950d-298e5319b036_rw_1920.png?h=143c8dc5433a63eab917206c6f291936",
+          "local": "assets/maternidad-10.webp",
+          "alt": "",
+          "width": 1808,
+          "height": 1204,
+          "bytes": 59250
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5e99fea-9b38-4185-bec3-3e01c29816ec_rw_1920.png?h=afbc6f49bdd402d1141888a2ae49ea0e",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5e99fea-9b38-4185-bec3-3e01c29816ec_rw_1920.png?h=afbc6f49bdd402d1141888a2ae49ea0e",
+          "local": "assets/maternidad-11.webp",
+          "alt": "",
+          "width": 1812,
+          "height": 1204,
+          "bytes": 100520
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/36d978c0-9a8f-4cbe-8edd-8012cce411e3_rw_1920.png?h=e83fe5641b6ba673d5a3fe9164e1b180",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/36d978c0-9a8f-4cbe-8edd-8012cce411e3_rw_1920.png?h=e83fe5641b6ba673d5a3fe9164e1b180",
+          "local": "assets/maternidad-12.webp",
+          "alt": "",
+          "width": 1814,
+          "height": 1204,
+          "bytes": 70182
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e0b245fe-97f5-47d2-8f26-cb7fdae2bb7d_rw_1920.png?h=91c477f93d4bc4a3670d2457215f4076",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e0b245fe-97f5-47d2-8f26-cb7fdae2bb7d_rw_1920.png?h=91c477f93d4bc4a3670d2457215f4076",
+          "local": "assets/maternidad-13.webp",
+          "alt": "",
+          "width": 1810,
+          "height": 1206,
+          "bytes": 31552
+        }
+      ],
+      "videos": [],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "This photography project explores the emotional and physical insecurities experienced by a mother and how they can silently influence her daughter. Through a series of images, the project examines the transmission of insecurities across generations and the subtle ways in which a parent's relationship with herself can shape her child's perception of her own identity."
+        },
+        {
+          "type": "text",
+          "text": "The decision to work in black and white was not purely aesthetic; it was an intentional choice to reinforce the project's emotional depth. By removing colour, the focus shifts to emotions, gestures, and the atmosphere of each image. The monochromatic palette evokes memories and unspoken feelings, while emphasising the sense of emptiness, emotional restraint, and inner disconnection experienced by the mother."
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/008c234c-40bc-40f4-81f8-6d433373f339_rw_1920.png?h=fcf5abd9f8a80338fb38ae53f87441de",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/008c234c-40bc-40f4-81f8-6d433373f339_rw_1920.png?h=fcf5abd9f8a80338fb38ae53f87441de",
+            "local": "assets/maternidad-01.webp",
+            "alt": "",
+            "width": 1808,
+            "height": 1204,
+            "bytes": 52824
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d760e82d-fd00-4129-b8f3-abfc3c4b7a85_rw_1920.png?h=20dcdc354302bc9df627e887b247d228",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d760e82d-fd00-4129-b8f3-abfc3c4b7a85_rw_1920.png?h=20dcdc354302bc9df627e887b247d228",
+            "local": "assets/maternidad-02.webp",
+            "alt": "",
+            "width": 1806,
+            "height": 1202,
+            "bytes": 66354
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/cf0c1426-1c17-4f22-9fbb-17a9fd664606_rw_1920.png?h=a80400016fba4e357234002af1e8505c",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/cf0c1426-1c17-4f22-9fbb-17a9fd664606_rw_1920.png?h=a80400016fba4e357234002af1e8505c",
+            "local": "assets/maternidad-03.webp",
+            "alt": "",
+            "width": 1810,
+            "height": 1202,
+            "bytes": 110652
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/b90f8c45-e5d7-4191-8a3a-b38ccb2b2a32_rw_1920.png?h=6b2eb28f9d290f4796bc7e8e5c864349",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/b90f8c45-e5d7-4191-8a3a-b38ccb2b2a32_rw_1920.png?h=6b2eb28f9d290f4796bc7e8e5c864349",
+            "local": "assets/maternidad-04.webp",
+            "alt": "",
+            "width": 1812,
+            "height": 1202,
+            "bytes": 178006
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/072446e9-f1e3-456e-ba40-2366dfcdede0_rw_1920.png?h=64906e0d39090e7d53993c7beeef6b2c",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/072446e9-f1e3-456e-ba40-2366dfcdede0_rw_1920.png?h=64906e0d39090e7d53993c7beeef6b2c",
+            "local": "assets/maternidad-05.webp",
+            "alt": "",
+            "width": 1808,
+            "height": 1202,
+            "bytes": 101562
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c34e576e-46e4-404b-880c-ef7ce190195a_rw_1920.png?h=b0f37293620bd092b6c98f3aaad01086",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c34e576e-46e4-404b-880c-ef7ce190195a_rw_1920.png?h=b0f37293620bd092b6c98f3aaad01086",
+            "local": "assets/maternidad-06.webp",
+            "alt": "",
+            "width": 1810,
+            "height": 1206,
+            "bytes": 86714
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bde46f04-ccfd-45ef-b700-4f3cfa7b1c13_rw_1920.png?h=40e4466a2613ec218d7b337fb4ca6720",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bde46f04-ccfd-45ef-b700-4f3cfa7b1c13_rw_1920.png?h=40e4466a2613ec218d7b337fb4ca6720",
+            "local": "assets/maternidad-07.webp",
+            "alt": "",
+            "width": 1810,
+            "height": 1204,
+            "bytes": 101888
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c7ba4915-b843-4e6b-90e9-298dd0cd9926_rw_1920.png?h=a350c2113552fa650a680b4bfbdb4d13",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c7ba4915-b843-4e6b-90e9-298dd0cd9926_rw_1920.png?h=a350c2113552fa650a680b4bfbdb4d13",
+            "local": "assets/maternidad-08.webp",
+            "alt": "",
+            "width": 1810,
+            "height": 1202,
+            "bytes": 143060
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0d975d0e-02b7-4f6c-b4b8-3b6b912f45a5_rw_1920.png?h=534e937504876cbce60ce9e9de435e83",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0d975d0e-02b7-4f6c-b4b8-3b6b912f45a5_rw_1920.png?h=534e937504876cbce60ce9e9de435e83",
+            "local": "assets/maternidad-09.webp",
+            "alt": "",
+            "width": 1812,
+            "height": 1204,
+            "bytes": 119312
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d4221bd9-af12-4110-950d-298e5319b036_rw_1920.png?h=143c8dc5433a63eab917206c6f291936",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d4221bd9-af12-4110-950d-298e5319b036_rw_1920.png?h=143c8dc5433a63eab917206c6f291936",
+            "local": "assets/maternidad-10.webp",
+            "alt": "",
+            "width": 1808,
+            "height": 1204,
+            "bytes": 59250
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5e99fea-9b38-4185-bec3-3e01c29816ec_rw_1920.png?h=afbc6f49bdd402d1141888a2ae49ea0e",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5e99fea-9b38-4185-bec3-3e01c29816ec_rw_1920.png?h=afbc6f49bdd402d1141888a2ae49ea0e",
+            "local": "assets/maternidad-11.webp",
+            "alt": "",
+            "width": 1812,
+            "height": 1204,
+            "bytes": 100520
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/36d978c0-9a8f-4cbe-8edd-8012cce411e3_rw_1920.png?h=e83fe5641b6ba673d5a3fe9164e1b180",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/36d978c0-9a8f-4cbe-8edd-8012cce411e3_rw_1920.png?h=e83fe5641b6ba673d5a3fe9164e1b180",
+            "local": "assets/maternidad-12.webp",
+            "alt": "",
+            "width": 1814,
+            "height": 1204,
+            "bytes": 70182
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e0b245fe-97f5-47d2-8f26-cb7fdae2bb7d_rw_1920.png?h=91c477f93d4bc4a3670d2457215f4076",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e0b245fe-97f5-47d2-8f26-cb7fdae2bb7d_rw_1920.png?h=91c477f93d4bc4a3670d2457215f4076",
+            "local": "assets/maternidad-13.webp",
+            "alt": "",
+            "width": 1810,
+            "height": 1206,
+            "bytes": 31552
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "verano",
+      "source": "https://anarodriguezpiqu.myportfolio.com/verano",
+      "title": "FRIENDS",
+      "year": 2024,
+      "paragraphs": [
+        "I love capturing the people I love and the little moments that make life special. I take my pink 2013 Canon IXUS everywhere, photographing my friends, everyday moments, and memories I never want to forget. I’ve always loved making videos of my summers and travels, keeping little pieces of my life that I can look back on years later. Here are some of my favourite memories."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bd8d099b-ba37-4594-82f4-80c963c8c59c_rwc_83x0x3683x2880x1920.jpg?h=44ff4bf360f8065d2b265e7806701612",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bd8d099b-ba37-4594-82f4-80c963c8c59c_rwc_83x0x3683x2880x3683.jpg?h=c1fffb79645f964e66da7e44eb9735e1",
+        "local": "assets/verano-cover-01.webp",
+        "alt": "",
+        "width": 1920,
+        "height": 1501,
+        "bytes": 165426,
+        "thumbnail": "assets/verano-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/5ae72427-a253-4463-a1ba-874d10f56a23_rwc_133x0x3683x2880x1920.jpg?h=2b169672530822812ee02f28edf5db91",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/5ae72427-a253-4463-a1ba-874d10f56a23_rwc_133x0x3683x2880x3683.jpg?h=c29d58ea9c60f25814cd86e48096762b",
+          "local": "assets/verano-cover-02.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1501,
+          "bytes": 202002,
+          "thumbnail": "assets/verano-cover-02-thumb.webp"
+        }
+      ],
+      "images": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6c167ac0-3da2-4056-bc9e-6098a5d38d6f_rw_1920.JPG?h=9b7986de3ada4d8201f984b8907f7857",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6c167ac0-3da2-4056-bc9e-6098a5d38d6f_rw_3840.JPG?h=dbc015c61e283d5351e8d4a9b471db47",
+          "local": "assets/verano-01.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 175690
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c5c32105-87a3-489c-a677-d4c1d7b01065_rw_1920.JPG?h=337861a511c10db538afaa12f6f446d2",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c5c32105-87a3-489c-a677-d4c1d7b01065_rw_3840.JPG?h=c694428126d08b267159a217a59c6f42",
+          "local": "assets/verano-02.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 110396
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eda67cf4-d523-4456-9afd-e29135b85eba_rw_1920.JPG?h=de685f6f13076e835c2e5863b41bb104",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eda67cf4-d523-4456-9afd-e29135b85eba_rw_3840.JPG?h=eb237d648c4d66621e377f1769e5cb9e",
+          "local": "assets/verano-03.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 190324
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6417ded3-8420-476a-86c4-29dac98ede91_rw_1920.JPG?h=a4701e9f472b10afc0ac3b58941fee0e",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6417ded3-8420-476a-86c4-29dac98ede91_rw_3840.JPG?h=f18a8a6a5c1cb051094f99a3960a9c73",
+          "local": "assets/verano-04.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 230752
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e3a78e0b-8165-451e-bfda-56d38a140a8d_rw_1920.JPG?h=befa5867a10a6e413e4db6125f04c3fa",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e3a78e0b-8165-451e-bfda-56d38a140a8d_rw_3840.JPG?h=73764cf31edebb784dfc63091d7f26de",
+          "local": "assets/verano-05.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 154504
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/415ba67e-4a71-4513-a9e1-02b7daf064f8_rw_1920.JPG?h=7f9bde8d7d20bbee96953498e1ef45f6",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/415ba67e-4a71-4513-a9e1-02b7daf064f8_rw_3840.JPG?h=10861823257b8ffc8d71e7f7e9a93740",
+          "local": "assets/verano-06.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 143438
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d3ad9996-4bb4-4d6c-a350-7de3c34deef4_rw_1920.JPG?h=ff8b9ab98462619b23f7ec7d5cf136dd",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d3ad9996-4bb4-4d6c-a350-7de3c34deef4_rw_3840.JPG?h=36b08003459b21cf34cb3ffea51fc33d",
+          "local": "assets/verano-07.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 202854
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/aa669a9e-6be9-4b82-9dd4-0b197af468ee_rw_1920.JPG?h=da497fec6b9893340900f20662f2f066",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/aa669a9e-6be9-4b82-9dd4-0b197af468ee_rw_3840.JPG?h=1421fefc516ee06002a1aed716d24a2c",
+          "local": "assets/verano-08.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 320628
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/270c8ace-bd1b-4df5-900b-6e0523ef3969_rw_1920.JPG?h=07f259ccec7d0c9a41892c78f7f6a63e",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/270c8ace-bd1b-4df5-900b-6e0523ef3969_rw_3840.JPG?h=5c952bfe0e6dde8af256ab7e7fb4e812",
+          "local": "assets/verano-09.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 151150
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/26bb563c-3cd7-4564-9bc6-ff08631ee8e6_rw_1920.JPG?h=4f535a56c709f47155e5a08bc9e772c0",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/26bb563c-3cd7-4564-9bc6-ff08631ee8e6_rw_3840.JPG?h=8105a0ea6f5482acb67c7b1e5904306f",
+          "local": "assets/verano-10.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 223728
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ac7a9e3e-61e6-4518-a136-42fdbdbdb511_rw_1920.JPG?h=1cc071df8aa99e488b157abcb524833a",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ac7a9e3e-61e6-4518-a136-42fdbdbdb511_rw_3840.JPG?h=e4c4145c645c90f509846df41a8f8155",
+          "local": "assets/verano-11.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 430426
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/841491e0-9146-40ea-8f14-e65d77236152_rw_1920.JPG?h=a4b114dfdbfb31caead006757f85a6bf",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/841491e0-9146-40ea-8f14-e65d77236152_rw_3840.JPG?h=8de9f9472b35c2d0ee9c4cd8a70b13e5",
+          "local": "assets/verano-12.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 158278
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a813e18d-e57c-442f-a2d2-0b22b04b81fb_rw_1920.JPG?h=77a164c3255b8165343aaad6f4229456",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a813e18d-e57c-442f-a2d2-0b22b04b81fb_rw_3840.JPG?h=6e724b8f6890e85334e8328de1de7592",
+          "local": "assets/verano-13.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 194974
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/66b1b0ce-31bd-4109-986f-79e1da734536_rw_1920.JPG?h=a928ea1b31900e54fda38f384b0a489f",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/66b1b0ce-31bd-4109-986f-79e1da734536_rw_3840.JPG?h=7318f0eea346ea79ed3f6f683b401cc4",
+          "local": "assets/verano-14.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 399006
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9e547fe6-ebd6-4aec-ad62-552ee64786f9_rw_1920.JPG?h=05f219543250b5f62742330cf84a0a78",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9e547fe6-ebd6-4aec-ad62-552ee64786f9_rw_3840.JPG?h=dd252778328e81702534849738c89dcf",
+          "local": "assets/verano-15.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 134800
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00ad877e-970d-4ac0-b24b-5a5b22f44482_rw_1920.JPG?h=2ae4b0d065cbf2eae34579ccc6da57ad",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00ad877e-970d-4ac0-b24b-5a5b22f44482_rw_3840.JPG?h=3c9b42ad26ec0db55a083dbc528298e8",
+          "local": "assets/verano-16.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 916358
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/3110973f-64ab-4353-9d20-39b584247c9c_rw_1920.JPG?h=0deec15b68e9a8e02218ddab7b61dd6b",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/3110973f-64ab-4353-9d20-39b584247c9c_rw_3840.JPG?h=27a712e81935437dde85106f5ecf75c7",
+          "local": "assets/verano-17.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 121438
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e8460e82-c2d0-4349-b353-c7693ae317bd_rw_1920.JPG?h=6d2370e22b7451236726a7870765c6ef",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e8460e82-c2d0-4349-b353-c7693ae317bd_rw_3840.JPG?h=fbc3dc15f01f7025a1f7b84c6b25da9b",
+          "local": "assets/verano-18.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 538798
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0b922e84-9019-4a84-981c-657445275222_rw_1920.JPG?h=1b1d434da2f6967fd023ac462103b859",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0b922e84-9019-4a84-981c-657445275222_rw_3840.JPG?h=1fcfa89aafbae50a25eb57b46936dcad",
+          "local": "assets/verano-19.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 144138
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eb165484-a16c-4d28-86c7-e09c1a42e107_rw_1920.JPG?h=261408aff8ef8e5c26291d41d950685b",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eb165484-a16c-4d28-86c7-e09c1a42e107_rw_3840.JPG?h=a42760716a4ac990339fb815b7c8a8c5",
+          "local": "assets/verano-20.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 163978
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/313f20c3-3753-4951-9d2a-879aa1f10ec6_rw_1920.JPG?h=6ea4c25ffd48811d8020da5efb454466",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/313f20c3-3753-4951-9d2a-879aa1f10ec6_rw_3840.JPG?h=064f4c9f4e9def1708944ff01045b2b6",
+          "local": "assets/verano-21.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 285990
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/813c5b39-b833-452b-9e4a-43c1d75648d8_rw_1920.JPG?h=2b262aaf1fd8f6b778c6b03da0eba222",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/813c5b39-b833-452b-9e4a-43c1d75648d8_rw_3840.JPG?h=02719258303a6b13a2787ae8f209383f",
+          "local": "assets/verano-22.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 185472
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59a03a7c-0e6d-4c2a-9407-ff575b21e20e_rw_1920.JPG?h=a466cf5cb7f10757d12e214e4f13d7d4",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59a03a7c-0e6d-4c2a-9407-ff575b21e20e_rw_3840.JPG?h=e717ef3a4be3f0fd83b00db3afd346c7",
+          "local": "assets/verano-23.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 155270
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/211db8a7-a0e7-4f1b-9830-4bbebdc4e4f1_rw_1920.JPG?h=a7c8b402840a0821432a4e71691d050a",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/211db8a7-a0e7-4f1b-9830-4bbebdc4e4f1_rw_3840.JPG?h=1aa0f3c1ee11a19f508c0e0a498302be",
+          "local": "assets/verano-24.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 132650
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/311fc0ef-1881-4c19-bd86-f837c78c0331_rw_1920.JPG?h=2356eb002fb9e0e6398ae87ab801519a",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/311fc0ef-1881-4c19-bd86-f837c78c0331_rw_3840.JPG?h=d140ad24f89df6ef06ade2bce4af0e9e",
+          "local": "assets/verano-25.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 156076
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e99afb5b-f28b-468b-9d1d-d536184b3460_rw_1920.JPG?h=fa77f6570397dbdb5140ae8ad0b44140",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e99afb5b-f28b-468b-9d1d-d536184b3460_rw_3840.JPG?h=5f0ee7c7f36d535df6c5316c3877330d",
+          "local": "assets/verano-26.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 627582
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/351d79a0-623f-42b1-a49d-dc87268a04d2_rw_1920.JPG?h=5b95003d771054235f2357e3376f3b13",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/351d79a0-623f-42b1-a49d-dc87268a04d2_rw_3840.JPG?h=2680769523c3f55ebc9f275fc838bbe3",
+          "local": "assets/verano-27.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 205576
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ab433cac-14ea-4bd1-a23a-dfc1e761c140_rw_1920.JPG?h=f46049a65cb2e1dc77ab07f4afeb719f",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ab433cac-14ea-4bd1-a23a-dfc1e761c140_rw_3840.JPG?h=25990f708df11aa8badb41eec79cbeb2",
+          "local": "assets/verano-28.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 397260
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/45aa4e2e-4e05-4b9e-beec-e6bd628eaeac_rw_1920.JPG?h=36283e3961e08d6329d387d26214f55e",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/45aa4e2e-4e05-4b9e-beec-e6bd628eaeac_rw_3840.JPG?h=10140fa167c24d0eec44133e1a2393d5",
+          "local": "assets/verano-29.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 195606
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5b1b48f-c1e4-4e85-8e64-d22484c1c7e8_rw_1920.JPG?h=430cda36a457f6dbb5598371ed656698",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5b1b48f-c1e4-4e85-8e64-d22484c1c7e8_rw_3840.JPG?h=efa803063a3bd1a8256114242ae9a1ba",
+          "local": "assets/verano-30.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 179914
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a42d1e3b-e925-4dd2-93ee-37cbdf6ca6e3_rw_1920.JPG?h=79dcedebba11dc932edee8588fc58ecd",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a42d1e3b-e925-4dd2-93ee-37cbdf6ca6e3_rw_3840.JPG?h=ac13c6a8b4d353e74598169a82da9e7d",
+          "local": "assets/verano-31.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 259112
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ed9ce39-6407-4c0d-85a5-8da5d2df7fe5_rw_1920.JPG?h=5c28005d3528dbb2e3c5c181e50da69f",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ed9ce39-6407-4c0d-85a5-8da5d2df7fe5_rw_3840.JPG?h=f248c99b074657f35037234b15ff4f3b",
+          "local": "assets/verano-32.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 216406
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/588a9985-8814-47f4-87d1-597964bafbc0_rw_1920.JPG?h=7381a16f0fab1f06a61c61b7580c5a2c",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/588a9985-8814-47f4-87d1-597964bafbc0_rw_3840.JPG?h=24071a6c236020464d8d4850507b356e",
+          "local": "assets/verano-33.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 222184
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1fee97e1-ba71-47e0-9133-c87e03702c9a_rw_1920.JPG?h=73a9ab461b520f5a3f8b655c6e7c9165",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1fee97e1-ba71-47e0-9133-c87e03702c9a_rw_3840.JPG?h=9ac42e0363c24777a7e9d085016a29c3",
+          "local": "assets/verano-34.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 244278
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d3e7abc-a30c-4478-b8e1-e5e82e715106_rw_1920.jpg?h=75a2815df407bbf68f9ea9619536566d",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d3e7abc-a30c-4478-b8e1-e5e82e715106_rw_1920.jpg?h=75a2815df407bbf68f9ea9619536566d",
+          "local": "assets/verano-35.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 58480
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59d37f04-865a-49bd-b6c2-c26b6dd30465_rw_1920.JPG?h=7b6c15ee9dc2fbf2b5a6dc3c94a3a013",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59d37f04-865a-49bd-b6c2-c26b6dd30465_rw_3840.JPG?h=fc54cedbc8099a6c2ee8152439b66419",
+          "local": "assets/verano-36.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 235076
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/64db5a23-cc0b-4548-9378-a5c1b4f1970f_rw_1920.JPG?h=5fe6210ff20920e6651b0950d1851664",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/64db5a23-cc0b-4548-9378-a5c1b4f1970f_rw_3840.JPG?h=6de5e639b350b46bc21094836c92d228",
+          "local": "assets/verano-37.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 329026
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/16bae9d1-d4cf-45ea-abd5-3481204b0402_rw_1920.JPG?h=7356170759ac1d14c7b0de907396f735",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/16bae9d1-d4cf-45ea-abd5-3481204b0402_rw_3840.JPG?h=47d31b7a3989ecec08c071d48ab6ab0d",
+          "local": "assets/verano-38.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 376582
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8326e865-ae87-4444-b9eb-e7ea01c4c76e_rw_1920.JPG?h=93cc78bd5d52e5371155fe2deacc7c7a",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8326e865-ae87-4444-b9eb-e7ea01c4c76e_rw_3840.JPG?h=1ff3232980b43d6ab373e77ef527df84",
+          "local": "assets/verano-39.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 250218
+        }
+      ],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/TJLKyehHP3R/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "TJLKyehHP3R",
+          "duration": 226.393,
+          "poster": "assets/verano-video-01.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/6q5tQoJRhuu/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "6q5tQoJRhuu",
+          "duration": 215.816,
+          "poster": "assets/verano-video-02.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "I love capturing the people I love and the little moments that make life special. I take my pink 2013 Canon IXUS everywhere, photographing my friends, everyday moments, and memories I never want to forget. I’ve always loved making videos of my summers and travels, keeping little pieces of my life that I can look back on years later. Here are some of my favourite memories."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/TJLKyehHP3R/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "TJLKyehHP3R",
+            "duration": 226.393,
+            "poster": "assets/verano-video-01.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6c167ac0-3da2-4056-bc9e-6098a5d38d6f_rw_1920.JPG?h=9b7986de3ada4d8201f984b8907f7857",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6c167ac0-3da2-4056-bc9e-6098a5d38d6f_rw_3840.JPG?h=dbc015c61e283d5351e8d4a9b471db47",
+            "local": "assets/verano-01.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 175690
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c5c32105-87a3-489c-a677-d4c1d7b01065_rw_1920.JPG?h=337861a511c10db538afaa12f6f446d2",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c5c32105-87a3-489c-a677-d4c1d7b01065_rw_3840.JPG?h=c694428126d08b267159a217a59c6f42",
+            "local": "assets/verano-02.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 110396
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eda67cf4-d523-4456-9afd-e29135b85eba_rw_1920.JPG?h=de685f6f13076e835c2e5863b41bb104",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eda67cf4-d523-4456-9afd-e29135b85eba_rw_3840.JPG?h=eb237d648c4d66621e377f1769e5cb9e",
+            "local": "assets/verano-03.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 190324
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6417ded3-8420-476a-86c4-29dac98ede91_rw_1920.JPG?h=a4701e9f472b10afc0ac3b58941fee0e",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/6417ded3-8420-476a-86c4-29dac98ede91_rw_3840.JPG?h=f18a8a6a5c1cb051094f99a3960a9c73",
+            "local": "assets/verano-04.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 230752
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e3a78e0b-8165-451e-bfda-56d38a140a8d_rw_1920.JPG?h=befa5867a10a6e413e4db6125f04c3fa",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e3a78e0b-8165-451e-bfda-56d38a140a8d_rw_3840.JPG?h=73764cf31edebb784dfc63091d7f26de",
+            "local": "assets/verano-05.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 154504
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/415ba67e-4a71-4513-a9e1-02b7daf064f8_rw_1920.JPG?h=7f9bde8d7d20bbee96953498e1ef45f6",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/415ba67e-4a71-4513-a9e1-02b7daf064f8_rw_3840.JPG?h=10861823257b8ffc8d71e7f7e9a93740",
+            "local": "assets/verano-06.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 143438
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d3ad9996-4bb4-4d6c-a350-7de3c34deef4_rw_1920.JPG?h=ff8b9ab98462619b23f7ec7d5cf136dd",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/d3ad9996-4bb4-4d6c-a350-7de3c34deef4_rw_3840.JPG?h=36b08003459b21cf34cb3ffea51fc33d",
+            "local": "assets/verano-07.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 202854
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/aa669a9e-6be9-4b82-9dd4-0b197af468ee_rw_1920.JPG?h=da497fec6b9893340900f20662f2f066",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/aa669a9e-6be9-4b82-9dd4-0b197af468ee_rw_3840.JPG?h=1421fefc516ee06002a1aed716d24a2c",
+            "local": "assets/verano-08.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 320628
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/270c8ace-bd1b-4df5-900b-6e0523ef3969_rw_1920.JPG?h=07f259ccec7d0c9a41892c78f7f6a63e",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/270c8ace-bd1b-4df5-900b-6e0523ef3969_rw_3840.JPG?h=5c952bfe0e6dde8af256ab7e7fb4e812",
+            "local": "assets/verano-09.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 151150
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/26bb563c-3cd7-4564-9bc6-ff08631ee8e6_rw_1920.JPG?h=4f535a56c709f47155e5a08bc9e772c0",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/26bb563c-3cd7-4564-9bc6-ff08631ee8e6_rw_3840.JPG?h=8105a0ea6f5482acb67c7b1e5904306f",
+            "local": "assets/verano-10.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 223728
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ac7a9e3e-61e6-4518-a136-42fdbdbdb511_rw_1920.JPG?h=1cc071df8aa99e488b157abcb524833a",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ac7a9e3e-61e6-4518-a136-42fdbdbdb511_rw_3840.JPG?h=e4c4145c645c90f509846df41a8f8155",
+            "local": "assets/verano-11.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 430426
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/841491e0-9146-40ea-8f14-e65d77236152_rw_1920.JPG?h=a4b114dfdbfb31caead006757f85a6bf",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/841491e0-9146-40ea-8f14-e65d77236152_rw_3840.JPG?h=8de9f9472b35c2d0ee9c4cd8a70b13e5",
+            "local": "assets/verano-12.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 158278
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a813e18d-e57c-442f-a2d2-0b22b04b81fb_rw_1920.JPG?h=77a164c3255b8165343aaad6f4229456",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a813e18d-e57c-442f-a2d2-0b22b04b81fb_rw_3840.JPG?h=6e724b8f6890e85334e8328de1de7592",
+            "local": "assets/verano-13.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 194974
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/66b1b0ce-31bd-4109-986f-79e1da734536_rw_1920.JPG?h=a928ea1b31900e54fda38f384b0a489f",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/66b1b0ce-31bd-4109-986f-79e1da734536_rw_3840.JPG?h=7318f0eea346ea79ed3f6f683b401cc4",
+            "local": "assets/verano-14.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 399006
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9e547fe6-ebd6-4aec-ad62-552ee64786f9_rw_1920.JPG?h=05f219543250b5f62742330cf84a0a78",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9e547fe6-ebd6-4aec-ad62-552ee64786f9_rw_3840.JPG?h=dd252778328e81702534849738c89dcf",
+            "local": "assets/verano-15.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 134800
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00ad877e-970d-4ac0-b24b-5a5b22f44482_rw_1920.JPG?h=2ae4b0d065cbf2eae34579ccc6da57ad",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00ad877e-970d-4ac0-b24b-5a5b22f44482_rw_3840.JPG?h=3c9b42ad26ec0db55a083dbc528298e8",
+            "local": "assets/verano-16.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 916358
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/3110973f-64ab-4353-9d20-39b584247c9c_rw_1920.JPG?h=0deec15b68e9a8e02218ddab7b61dd6b",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/3110973f-64ab-4353-9d20-39b584247c9c_rw_3840.JPG?h=27a712e81935437dde85106f5ecf75c7",
+            "local": "assets/verano-17.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 121438
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e8460e82-c2d0-4349-b353-c7693ae317bd_rw_1920.JPG?h=6d2370e22b7451236726a7870765c6ef",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e8460e82-c2d0-4349-b353-c7693ae317bd_rw_3840.JPG?h=fbc3dc15f01f7025a1f7b84c6b25da9b",
+            "local": "assets/verano-18.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 538798
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0b922e84-9019-4a84-981c-657445275222_rw_1920.JPG?h=1b1d434da2f6967fd023ac462103b859",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/0b922e84-9019-4a84-981c-657445275222_rw_3840.JPG?h=1fcfa89aafbae50a25eb57b46936dcad",
+            "local": "assets/verano-19.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 144138
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eb165484-a16c-4d28-86c7-e09c1a42e107_rw_1920.JPG?h=261408aff8ef8e5c26291d41d950685b",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/eb165484-a16c-4d28-86c7-e09c1a42e107_rw_3840.JPG?h=a42760716a4ac990339fb815b7c8a8c5",
+            "local": "assets/verano-20.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 163978
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/313f20c3-3753-4951-9d2a-879aa1f10ec6_rw_1920.JPG?h=6ea4c25ffd48811d8020da5efb454466",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/313f20c3-3753-4951-9d2a-879aa1f10ec6_rw_3840.JPG?h=064f4c9f4e9def1708944ff01045b2b6",
+            "local": "assets/verano-21.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 285990
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/813c5b39-b833-452b-9e4a-43c1d75648d8_rw_1920.JPG?h=2b262aaf1fd8f6b778c6b03da0eba222",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/813c5b39-b833-452b-9e4a-43c1d75648d8_rw_3840.JPG?h=02719258303a6b13a2787ae8f209383f",
+            "local": "assets/verano-22.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 185472
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59a03a7c-0e6d-4c2a-9407-ff575b21e20e_rw_1920.JPG?h=a466cf5cb7f10757d12e214e4f13d7d4",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59a03a7c-0e6d-4c2a-9407-ff575b21e20e_rw_3840.JPG?h=e717ef3a4be3f0fd83b00db3afd346c7",
+            "local": "assets/verano-23.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 155270
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/211db8a7-a0e7-4f1b-9830-4bbebdc4e4f1_rw_1920.JPG?h=a7c8b402840a0821432a4e71691d050a",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/211db8a7-a0e7-4f1b-9830-4bbebdc4e4f1_rw_3840.JPG?h=1aa0f3c1ee11a19f508c0e0a498302be",
+            "local": "assets/verano-24.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 132650
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/311fc0ef-1881-4c19-bd86-f837c78c0331_rw_1920.JPG?h=2356eb002fb9e0e6398ae87ab801519a",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/311fc0ef-1881-4c19-bd86-f837c78c0331_rw_3840.JPG?h=d140ad24f89df6ef06ade2bce4af0e9e",
+            "local": "assets/verano-25.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 156076
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e99afb5b-f28b-468b-9d1d-d536184b3460_rw_1920.JPG?h=fa77f6570397dbdb5140ae8ad0b44140",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e99afb5b-f28b-468b-9d1d-d536184b3460_rw_3840.JPG?h=5f0ee7c7f36d535df6c5316c3877330d",
+            "local": "assets/verano-26.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 627582
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/351d79a0-623f-42b1-a49d-dc87268a04d2_rw_1920.JPG?h=5b95003d771054235f2357e3376f3b13",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/351d79a0-623f-42b1-a49d-dc87268a04d2_rw_3840.JPG?h=2680769523c3f55ebc9f275fc838bbe3",
+            "local": "assets/verano-27.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 205576
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ab433cac-14ea-4bd1-a23a-dfc1e761c140_rw_1920.JPG?h=f46049a65cb2e1dc77ab07f4afeb719f",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ab433cac-14ea-4bd1-a23a-dfc1e761c140_rw_3840.JPG?h=25990f708df11aa8badb41eec79cbeb2",
+            "local": "assets/verano-28.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 397260
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/45aa4e2e-4e05-4b9e-beec-e6bd628eaeac_rw_1920.JPG?h=36283e3961e08d6329d387d26214f55e",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/45aa4e2e-4e05-4b9e-beec-e6bd628eaeac_rw_3840.JPG?h=10140fa167c24d0eec44133e1a2393d5",
+            "local": "assets/verano-29.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 195606
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5b1b48f-c1e4-4e85-8e64-d22484c1c7e8_rw_1920.JPG?h=430cda36a457f6dbb5598371ed656698",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f5b1b48f-c1e4-4e85-8e64-d22484c1c7e8_rw_3840.JPG?h=efa803063a3bd1a8256114242ae9a1ba",
+            "local": "assets/verano-30.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 179914
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a42d1e3b-e925-4dd2-93ee-37cbdf6ca6e3_rw_1920.JPG?h=79dcedebba11dc932edee8588fc58ecd",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a42d1e3b-e925-4dd2-93ee-37cbdf6ca6e3_rw_3840.JPG?h=ac13c6a8b4d353e74598169a82da9e7d",
+            "local": "assets/verano-31.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 259112
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ed9ce39-6407-4c0d-85a5-8da5d2df7fe5_rw_1920.JPG?h=5c28005d3528dbb2e3c5c181e50da69f",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ed9ce39-6407-4c0d-85a5-8da5d2df7fe5_rw_3840.JPG?h=f248c99b074657f35037234b15ff4f3b",
+            "local": "assets/verano-32.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 216406
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/588a9985-8814-47f4-87d1-597964bafbc0_rw_1920.JPG?h=7381a16f0fab1f06a61c61b7580c5a2c",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/588a9985-8814-47f4-87d1-597964bafbc0_rw_3840.JPG?h=24071a6c236020464d8d4850507b356e",
+            "local": "assets/verano-33.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 222184
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1fee97e1-ba71-47e0-9133-c87e03702c9a_rw_1920.JPG?h=73a9ab461b520f5a3f8b655c6e7c9165",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1fee97e1-ba71-47e0-9133-c87e03702c9a_rw_3840.JPG?h=9ac42e0363c24777a7e9d085016a29c3",
+            "local": "assets/verano-34.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 244278
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d3e7abc-a30c-4478-b8e1-e5e82e715106_rw_1920.jpg?h=75a2815df407bbf68f9ea9619536566d",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8d3e7abc-a30c-4478-b8e1-e5e82e715106_rw_1920.jpg?h=75a2815df407bbf68f9ea9619536566d",
+            "local": "assets/verano-35.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 58480
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59d37f04-865a-49bd-b6c2-c26b6dd30465_rw_1920.JPG?h=7b6c15ee9dc2fbf2b5a6dc3c94a3a013",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/59d37f04-865a-49bd-b6c2-c26b6dd30465_rw_3840.JPG?h=fc54cedbc8099a6c2ee8152439b66419",
+            "local": "assets/verano-36.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 235076
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/64db5a23-cc0b-4548-9378-a5c1b4f1970f_rw_1920.JPG?h=5fe6210ff20920e6651b0950d1851664",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/64db5a23-cc0b-4548-9378-a5c1b4f1970f_rw_3840.JPG?h=6de5e639b350b46bc21094836c92d228",
+            "local": "assets/verano-37.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 329026
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/16bae9d1-d4cf-45ea-abd5-3481204b0402_rw_1920.JPG?h=7356170759ac1d14c7b0de907396f735",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/16bae9d1-d4cf-45ea-abd5-3481204b0402_rw_3840.JPG?h=47d31b7a3989ecec08c071d48ab6ab0d",
+            "local": "assets/verano-38.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 376582
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8326e865-ae87-4444-b9eb-e7ea01c4c76e_rw_1920.JPG?h=93cc78bd5d52e5371155fe2deacc7c7a",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8326e865-ae87-4444-b9eb-e7ea01c4c76e_rw_3840.JPG?h=1ff3232980b43d6ab373e77ef527df84",
+            "local": "assets/verano-39.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 250218
+          }
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/6q5tQoJRhuu/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "6q5tQoJRhuu",
+            "duration": 215.816,
+            "poster": "assets/verano-video-02.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "3d-animation",
+      "source": "https://anarodriguezpiqu.myportfolio.com/3d-animation",
+      "title": "3D MODELING",
+      "year": 2024,
+      "paragraphs": [
+        "A selection of university projects focused on 3D animation and digital sculpting, developed using ZBrush. These projects allowed me to explore 3D modelling techniques, character design, and digital form development."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c43ab30e-dc17-4e7c-a3a7-db16b520ffd0_rwc_372x0x751x587x751.jpg?h=1711ef026d5ccd604b050866aa1da530",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/c43ab30e-dc17-4e7c-a3a7-db16b520ffd0_rwc_372x0x751x587x751.jpg?h=1711ef026d5ccd604b050866aa1da530",
+        "local": "assets/3d-animation-cover-01.webp",
+        "alt": "",
+        "width": 751,
+        "height": 587,
+        "bytes": 16772,
+        "thumbnail": "assets/3d-animation-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/52638574-49c6-4552-8536-305e4b2323c9_rwc_155x0x1176x920x1176.jpg?h=ce3ce316e6047504d5b5b672d5aac708",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/52638574-49c6-4552-8536-305e4b2323c9_rwc_155x0x1176x920x1176.jpg?h=ce3ce316e6047504d5b5b672d5aac708",
+          "local": "assets/3d-animation-cover-02.webp",
+          "alt": "",
+          "width": 1176,
+          "height": 920,
+          "bytes": 21472,
+          "thumbnail": "assets/3d-animation-cover-02-thumb.webp"
+        }
+      ],
+      "images": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a1889566-298d-4ff2-95ab-fc5d3117b14e_rw_1920.jpg?h=9e594548423a896fefc0e6170dbfda69",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a1889566-298d-4ff2-95ab-fc5d3117b14e_rw_1920.jpg?h=9e594548423a896fefc0e6170dbfda69",
+          "local": "assets/3d-animation-01.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 27806
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/4f494df1-b798-4207-8478-4cb6fed18ed1_rw_1920.jpg?h=81b89f40d5acc53b9b042cd426c9cab7",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/4f494df1-b798-4207-8478-4cb6fed18ed1_rw_1920.jpg?h=81b89f40d5acc53b9b042cd426c9cab7",
+          "local": "assets/3d-animation-02.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 27188
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e47d7077-4777-4745-a7be-dbcb5ed4da26_rw_1920.jpg?h=486ad3ac3ce7067e38cf4d60dac0e5e1",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e47d7077-4777-4745-a7be-dbcb5ed4da26_rw_1920.jpg?h=486ad3ac3ce7067e38cf4d60dac0e5e1",
+          "local": "assets/3d-animation-03.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 22372
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1b4c1ac6-64bd-4d81-b089-96cc3226a42d_rw_1920.jpg?h=3264812e71d3275eecf7cadfddb8d6c3",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1b4c1ac6-64bd-4d81-b089-96cc3226a42d_rw_1920.jpg?h=3264812e71d3275eecf7cadfddb8d6c3",
+          "local": "assets/3d-animation-04.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 17838
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f638da90-e582-4642-a735-781bd2d5e27e_rw_1920.jpg?h=4ad8d14c36c50ff5ad21d95fa9fcf712",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f638da90-e582-4642-a735-781bd2d5e27e_rw_1920.jpg?h=4ad8d14c36c50ff5ad21d95fa9fcf712",
+          "local": "assets/3d-animation-05.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 23252
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e49cdd0d-04f1-434d-857f-2be22df4738e_rw_1920.jpg?h=430159b94c9bb48cec989b464d6f9649",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e49cdd0d-04f1-434d-857f-2be22df4738e_rw_1920.jpg?h=430159b94c9bb48cec989b464d6f9649",
+          "local": "assets/3d-animation-06.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 15230
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00aea3df-41b5-4822-8940-cc23117f928c_rw_1920.jpg?h=f5241ae57f5b95e49693f04367997eda",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00aea3df-41b5-4822-8940-cc23117f928c_rw_1920.jpg?h=f5241ae57f5b95e49693f04367997eda",
+          "local": "assets/3d-animation-07.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 17370
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/565ae706-e53b-4291-bfc0-7ce377981c2c_rw_1920.jpg?h=7fd49dae6b12d1ed1f9bafda50cb82e1",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/565ae706-e53b-4291-bfc0-7ce377981c2c_rw_1920.jpg?h=7fd49dae6b12d1ed1f9bafda50cb82e1",
+          "local": "assets/3d-animation-08.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 17202
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8aacee29-b5ab-421b-9915-c45ed0b6bd4f_rw_1920.jpg?h=5d180e26d06dade8c705a07a419bff81",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8aacee29-b5ab-421b-9915-c45ed0b6bd4f_rw_1920.jpg?h=5d180e26d06dade8c705a07a419bff81",
+          "local": "assets/3d-animation-09.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 12456
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ab99132-1ef8-44ff-9a7a-101e86772d1f_rw_1920.jpg?h=38bbc47be2e5442c7bbc1211a56f70ad",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ab99132-1ef8-44ff-9a7a-101e86772d1f_rw_1920.jpg?h=38bbc47be2e5442c7bbc1211a56f70ad",
+          "local": "assets/3d-animation-10.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 21592
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/86eb096b-6899-493d-acd6-b915026ea717_rw_1920.jpg?h=8e4f20f3b1b9ee4b9d89307e9b9cb736",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/86eb096b-6899-493d-acd6-b915026ea717_rw_1920.jpg?h=8e4f20f3b1b9ee4b9d89307e9b9cb736",
+          "local": "assets/3d-animation-11.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 18620
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1925f5e3-06c2-4aa9-90f9-32a9ef6b9243_rw_1920.jpg?h=8e327d9b02e9993b0076cb2d95417744",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1925f5e3-06c2-4aa9-90f9-32a9ef6b9243_rw_1920.jpg?h=8e327d9b02e9993b0076cb2d95417744",
+          "local": "assets/3d-animation-12.webp",
+          "alt": "",
+          "width": 1482,
+          "height": 920,
+          "bytes": 17598
+        }
+      ],
+      "videos": [],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A selection of university projects focused on 3D animation and digital sculpting, developed using ZBrush. These projects allowed me to explore 3D modelling techniques, character design, and digital form development."
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a1889566-298d-4ff2-95ab-fc5d3117b14e_rw_1920.jpg?h=9e594548423a896fefc0e6170dbfda69",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a1889566-298d-4ff2-95ab-fc5d3117b14e_rw_1920.jpg?h=9e594548423a896fefc0e6170dbfda69",
+            "local": "assets/3d-animation-01.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 27806
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/4f494df1-b798-4207-8478-4cb6fed18ed1_rw_1920.jpg?h=81b89f40d5acc53b9b042cd426c9cab7",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/4f494df1-b798-4207-8478-4cb6fed18ed1_rw_1920.jpg?h=81b89f40d5acc53b9b042cd426c9cab7",
+            "local": "assets/3d-animation-02.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 27188
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e47d7077-4777-4745-a7be-dbcb5ed4da26_rw_1920.jpg?h=486ad3ac3ce7067e38cf4d60dac0e5e1",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e47d7077-4777-4745-a7be-dbcb5ed4da26_rw_1920.jpg?h=486ad3ac3ce7067e38cf4d60dac0e5e1",
+            "local": "assets/3d-animation-03.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 22372
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1b4c1ac6-64bd-4d81-b089-96cc3226a42d_rw_1920.jpg?h=3264812e71d3275eecf7cadfddb8d6c3",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1b4c1ac6-64bd-4d81-b089-96cc3226a42d_rw_1920.jpg?h=3264812e71d3275eecf7cadfddb8d6c3",
+            "local": "assets/3d-animation-04.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 17838
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f638da90-e582-4642-a735-781bd2d5e27e_rw_1920.jpg?h=4ad8d14c36c50ff5ad21d95fa9fcf712",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/f638da90-e582-4642-a735-781bd2d5e27e_rw_1920.jpg?h=4ad8d14c36c50ff5ad21d95fa9fcf712",
+            "local": "assets/3d-animation-05.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 23252
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e49cdd0d-04f1-434d-857f-2be22df4738e_rw_1920.jpg?h=430159b94c9bb48cec989b464d6f9649",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e49cdd0d-04f1-434d-857f-2be22df4738e_rw_1920.jpg?h=430159b94c9bb48cec989b464d6f9649",
+            "local": "assets/3d-animation-06.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 15230
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00aea3df-41b5-4822-8940-cc23117f928c_rw_1920.jpg?h=f5241ae57f5b95e49693f04367997eda",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/00aea3df-41b5-4822-8940-cc23117f928c_rw_1920.jpg?h=f5241ae57f5b95e49693f04367997eda",
+            "local": "assets/3d-animation-07.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 17370
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/565ae706-e53b-4291-bfc0-7ce377981c2c_rw_1920.jpg?h=7fd49dae6b12d1ed1f9bafda50cb82e1",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/565ae706-e53b-4291-bfc0-7ce377981c2c_rw_1920.jpg?h=7fd49dae6b12d1ed1f9bafda50cb82e1",
+            "local": "assets/3d-animation-08.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 17202
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8aacee29-b5ab-421b-9915-c45ed0b6bd4f_rw_1920.jpg?h=5d180e26d06dade8c705a07a419bff81",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8aacee29-b5ab-421b-9915-c45ed0b6bd4f_rw_1920.jpg?h=5d180e26d06dade8c705a07a419bff81",
+            "local": "assets/3d-animation-09.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 12456
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ab99132-1ef8-44ff-9a7a-101e86772d1f_rw_1920.jpg?h=38bbc47be2e5442c7bbc1211a56f70ad",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9ab99132-1ef8-44ff-9a7a-101e86772d1f_rw_1920.jpg?h=38bbc47be2e5442c7bbc1211a56f70ad",
+            "local": "assets/3d-animation-10.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 21592
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/86eb096b-6899-493d-acd6-b915026ea717_rw_1920.jpg?h=8e4f20f3b1b9ee4b9d89307e9b9cb736",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/86eb096b-6899-493d-acd6-b915026ea717_rw_1920.jpg?h=8e4f20f3b1b9ee4b9d89307e9b9cb736",
+            "local": "assets/3d-animation-11.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 18620
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1925f5e3-06c2-4aa9-90f9-32a9ef6b9243_rw_1920.jpg?h=8e327d9b02e9993b0076cb2d95417744",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/1925f5e3-06c2-4aa9-90f9-32a9ef6b9243_rw_1920.jpg?h=8e327d9b02e9993b0076cb2d95417744",
+            "local": "assets/3d-animation-12.webp",
+            "alt": "",
+            "width": 1482,
+            "height": 920,
+            "bytes": 17598
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "snake",
+      "source": "https://anarodriguezpiqu.myportfolio.com/snake",
+      "title": "VIDEOMAPPING",
+      "year": 2025,
+      "paragraphs": [
+        "As part of a university project, we created a video mapping piece inspired by the classic mobile game Snake, reinterpreted through the visual principles of the Bauhaus movement. The final animation was adapted to the architecture of one of the university’s facades and projected onto the building. This project combined animation, graphic design, and spatial composition. Presented here are the final video, the projection, and selected images documenting the creative process."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/63588640-65ff-4536-82e3-123f1e471261_rwc_159x0x1596x1248x1596.png?h=bb8c17482b16e84dd556819d1ee86cfb",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/63588640-65ff-4536-82e3-123f1e471261_rwc_159x0x1596x1248x1596.png?h=bb8c17482b16e84dd556819d1ee86cfb",
+        "local": "assets/snake-cover-01.webp",
+        "alt": "",
+        "width": 1596,
+        "height": 1248,
+        "bytes": 68006,
+        "thumbnail": "assets/snake-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/7295a4b7-9647-49d2-8e5f-2bf24617f732_rwc_43x0x964x754x964.png?h=37336191f17e368d8c91e503c5943d94",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/7295a4b7-9647-49d2-8e5f-2bf24617f732_rwc_43x0x964x754x964.png?h=37336191f17e368d8c91e503c5943d94",
+          "local": "assets/snake-cover-02.webp",
+          "alt": "",
+          "width": 964,
+          "height": 754,
+          "bytes": 12390,
+          "thumbnail": "assets/snake-cover-02-thumb.webp"
+        }
+      ],
+      "images": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bdafb2cb-f065-4fa3-9015-2b61165475f3_rw_1920.jpg?h=2da2628eeefd6a89757c01d3072e9e66",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bdafb2cb-f065-4fa3-9015-2b61165475f3_rw_3840.jpg?h=1fbaa767bd9e5b5343b4a7f11cf92dad",
+          "local": "assets/snake-01.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 270374
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8566a104-88b3-4cbd-a367-84144b12de0e_rw_1920.png?h=84c9fcd4c96c411954905e72915179a3",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8566a104-88b3-4cbd-a367-84144b12de0e_rw_1920.png?h=84c9fcd4c96c411954905e72915179a3",
+          "local": "assets/snake-02.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 50702
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4f6c035-f3de-4cc1-82c1-6ccde3d4f3c4_rw_1920.jpg?h=00851b03445ee1614d9e3b471171ecde",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4f6c035-f3de-4cc1-82c1-6ccde3d4f3c4_rw_1920.jpg?h=00851b03445ee1614d9e3b471171ecde",
+          "local": "assets/snake-03.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 171584
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/180e4518-0a92-41a3-8b80-18cbb904004f_rw_1920.jpg?h=e0c398db1dc995c17cdcfccf5cfaa5cc",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/180e4518-0a92-41a3-8b80-18cbb904004f_rw_1920.jpg?h=e0c398db1dc995c17cdcfccf5cfaa5cc",
+          "local": "assets/snake-04.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 136420
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/edf52f70-c643-48fc-9b69-e0b8ad76e8d8_rw_1920.jpg?h=014b39573a5be4db3669f893fb0ceebd",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/edf52f70-c643-48fc-9b69-e0b8ad76e8d8_rw_1920.jpg?h=014b39573a5be4db3669f893fb0ceebd",
+          "local": "assets/snake-05.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 168328
+        },
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/abd11a45-a9d2-40a6-855f-e58646e59f9c_rw_1920.jpg?h=5d7a931e3a2552d3110a5a71b5247cdb",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/abd11a45-a9d2-40a6-855f-e58646e59f9c_rw_1920.jpg?h=5d7a931e3a2552d3110a5a71b5247cdb",
+          "local": "assets/snake-06.webp",
+          "alt": "",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 169648
+        }
+      ],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/MufcF_GCfLg/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "MufcF_GCfLg",
+          "duration": 115.407,
+          "poster": "assets/snake-video-01.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "This is the final video projected onto the university’s facade, where we had the opportunity to present our work in front of friends and fellow students."
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/2fJRqMxRBGA/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "2fJRqMxRBGA",
+          "duration": 125.25,
+          "poster": "assets/snake-video-02.webp",
+          "width": 640,
+          "height": 298,
+          "caption": "Final video projected onto the building’s facade, including the accompanying audio."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "As part of a university project, we created a video mapping piece inspired by the classic mobile game Snake, reinterpreted through the visual principles of the Bauhaus movement. The final animation was adapted to the architecture of one of the university’s facades and projected onto the building. This project combined animation, graphic design, and spatial composition. Presented here are the final video, the projection, and selected images documenting the creative process."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/MufcF_GCfLg/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "MufcF_GCfLg",
+            "duration": 115.407,
+            "poster": "assets/snake-video-01.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": "This is the final video projected onto the university’s facade, where we had the opportunity to present our work in front of friends and fellow students."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "MufcF_GCfLg",
+          "text": "This is the final video projected onto the university’s facade, where we had the opportunity to present our work in front of friends and fellow students."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/2fJRqMxRBGA/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "2fJRqMxRBGA",
+            "duration": 125.25,
+            "poster": "assets/snake-video-02.webp",
+            "width": 640,
+            "height": 298,
+            "caption": "Final video projected onto the building’s facade, including the accompanying audio."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "2fJRqMxRBGA",
+          "text": "Final video projected onto the building’s facade, including the accompanying audio."
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bdafb2cb-f065-4fa3-9015-2b61165475f3_rw_1920.jpg?h=2da2628eeefd6a89757c01d3072e9e66",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bdafb2cb-f065-4fa3-9015-2b61165475f3_rw_3840.jpg?h=1fbaa767bd9e5b5343b4a7f11cf92dad",
+            "local": "assets/snake-01.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1280,
+            "bytes": 270374
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8566a104-88b3-4cbd-a367-84144b12de0e_rw_1920.png?h=84c9fcd4c96c411954905e72915179a3",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/8566a104-88b3-4cbd-a367-84144b12de0e_rw_1920.png?h=84c9fcd4c96c411954905e72915179a3",
+            "local": "assets/snake-02.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1200,
+            "bytes": 50702
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4f6c035-f3de-4cc1-82c1-6ccde3d4f3c4_rw_1920.jpg?h=00851b03445ee1614d9e3b471171ecde",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/a4f6c035-f3de-4cc1-82c1-6ccde3d4f3c4_rw_1920.jpg?h=00851b03445ee1614d9e3b471171ecde",
+            "local": "assets/snake-03.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 171584
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/180e4518-0a92-41a3-8b80-18cbb904004f_rw_1920.jpg?h=e0c398db1dc995c17cdcfccf5cfaa5cc",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/180e4518-0a92-41a3-8b80-18cbb904004f_rw_1920.jpg?h=e0c398db1dc995c17cdcfccf5cfaa5cc",
+            "local": "assets/snake-04.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 136420
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/edf52f70-c643-48fc-9b69-e0b8ad76e8d8_rw_1920.jpg?h=014b39573a5be4db3669f893fb0ceebd",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/edf52f70-c643-48fc-9b69-e0b8ad76e8d8_rw_1920.jpg?h=014b39573a5be4db3669f893fb0ceebd",
+            "local": "assets/snake-05.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 168328
+          }
+        },
+        {
+          "type": "image",
+          "image": {
+            "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/abd11a45-a9d2-40a6-855f-e58646e59f9c_rw_1920.jpg?h=5d7a931e3a2552d3110a5a71b5247cdb",
+            "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/abd11a45-a9d2-40a6-855f-e58646e59f9c_rw_1920.jpg?h=5d7a931e3a2552d3110a5a71b5247cdb",
+            "local": "assets/snake-06.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 169648
+          }
+        }
+      ],
+      "captions": [
+        "This is the final video projected onto the university’s facade, where we had the opportunity to present our work in front of friends and fellow students.",
+        "Final video projected onto the building’s facade, including the accompanying audio."
+      ]
+    },
+    {
+      "slug": "motion-graphics",
+      "source": "https://anarodriguezpiqu.myportfolio.com/motion-graphics",
+      "title": "MOTION GRAPHICS",
+      "year": 2025,
+      "paragraphs": [
+        "A selection of projects developed using Adobe After Effects, showcasing my progress from my first experiments with animation and motion graphics (bee) to my most recent work, an educational video designed to explain concepts to children in a clear and engaging way. Although these may not be my strongest pieces, I believe it is important to showcase the learning process, the progress I have made, and how my skills have developed over time."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ee5e2b56-ae19-4a86-822e-f3db9da3b68e_rwc_0x5x1168x913x1168.png?h=b2d487342bede90a6b71509a92af302a",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ee5e2b56-ae19-4a86-822e-f3db9da3b68e_rwc_0x5x1168x913x1168.png?h=b2d487342bede90a6b71509a92af302a",
+        "local": "assets/motion-graphics-cover-01.webp",
+        "alt": "",
+        "width": 1168,
+        "height": 913,
+        "bytes": 90872,
+        "thumbnail": "assets/motion-graphics-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bf45369a-eb5e-4a2f-ba78-af35f05eb331_rwc_0x93x1032x806x1032.png?h=f8ad15acc4ee6dfa5601aa74f624df01",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/bf45369a-eb5e-4a2f-ba78-af35f05eb331_rwc_0x93x1032x806x1032.png?h=f8ad15acc4ee6dfa5601aa74f624df01",
+          "local": "assets/motion-graphics-cover-02.webp",
+          "alt": "",
+          "width": 1032,
+          "height": 806,
+          "bytes": 40238,
+          "thumbnail": "assets/motion-graphics-cover-02-thumb.webp"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/DzUHbvUqBnZ/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "DzUHbvUqBnZ",
+          "duration": 10,
+          "poster": "assets/motion-graphics-video-01.webp",
+          "width": 1280,
+          "height": 720,
+          "caption": ""
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/4IeRnyG3425/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "4IeRnyG3425",
+          "duration": 6,
+          "poster": "assets/motion-graphics-video-02.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/Po6A3y796tI/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "Po6A3y796tI",
+          "duration": 60,
+          "poster": "assets/motion-graphics-video-03.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A selection of projects developed using Adobe After Effects, showcasing my progress from my first experiments with animation and motion graphics (bee) to my most recent work, an educational video designed to explain concepts to children in a clear and engaging way. Although these may not be my strongest pieces, I believe it is important to showcase the learning process, the progress I have made, and how my skills have developed over time."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/DzUHbvUqBnZ/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "DzUHbvUqBnZ",
+            "duration": 10,
+            "poster": "assets/motion-graphics-video-01.webp",
+            "width": 1280,
+            "height": 720,
+            "caption": ""
+          }
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/4IeRnyG3425/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "4IeRnyG3425",
+            "duration": 6,
+            "poster": "assets/motion-graphics-video-02.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/Po6A3y796tI/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "Po6A3y796tI",
+            "duration": 60,
+            "poster": "assets/motion-graphics-video-03.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "3d-animation-1",
+      "source": "https://anarodriguezpiqu.myportfolio.com/3d-animation-1",
+      "title": "3D ANIMATION",
+      "year": 2025,
+      "paragraphs": [
+        "A selection of basic 3D animation projects created using Autodesk Maya, exploring fundamental animation techniques and developing my skills in 3D movement and object animation."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9d871c68-3c45-487d-9303-886af54b3a6b_rwc_224x252x1049x820x1920.jpg?h=cfd839665fe18644bc5c2dd4b9a274bc",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/9d871c68-3c45-487d-9303-886af54b3a6b_rwc_224x252x1049x820x1049.jpg?h=dc7b9ae6a95abb96f68309500f13e00b",
+        "local": "assets/3d-animation-1-cover-01.webp",
+        "alt": "",
+        "width": 1049,
+        "height": 820,
+        "bytes": 18676,
+        "thumbnail": "assets/3d-animation-1-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/02de6161-e425-461a-acab-08d0d7a72905_rwc_270x0x1381x1080x1920.jpg?h=16e3b54c4bd41d8ee4d901f53765ffe8",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/02de6161-e425-461a-acab-08d0d7a72905_rwc_270x0x1381x1080x1381.jpg?h=9824b4a6af01d2cf45d694f03fe534ef",
+          "local": "assets/3d-animation-1-cover-02.webp",
+          "alt": "",
+          "width": 1381,
+          "height": 1080,
+          "bytes": 21198,
+          "thumbnail": "assets/3d-animation-1-cover-02-thumb.webp"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/4cqwaaLQqiP/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "4cqwaaLQqiP",
+          "duration": 14.583,
+          "poster": "assets/3d-animation-1-video-01.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/Gfig77Pwvae/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "Gfig77Pwvae",
+          "duration": 8.333,
+          "poster": "assets/3d-animation-1-video-02.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": ""
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/L5j-Sr7yIGI/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "L5j-Sr7yIGI",
+          "duration": 4.583,
+          "poster": "assets/3d-animation-1-video-03.webp",
+          "width": 1119,
+          "height": 656,
+          "caption": ""
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A selection of basic 3D animation projects created using Autodesk Maya, exploring fundamental animation techniques and developing my skills in 3D movement and object animation."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/4cqwaaLQqiP/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "4cqwaaLQqiP",
+            "duration": 14.583,
+            "poster": "assets/3d-animation-1-video-01.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/Gfig77Pwvae/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "Gfig77Pwvae",
+            "duration": 8.333,
+            "poster": "assets/3d-animation-1-video-02.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": ""
+          }
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/L5j-Sr7yIGI/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "L5j-Sr7yIGI",
+            "duration": 4.583,
+            "poster": "assets/3d-animation-1-video-03.webp",
+            "width": 1119,
+            "height": 656,
+            "caption": ""
+          }
+        }
+      ],
+      "captions": []
+    },
+    {
+      "slug": "audiovisual-production",
+      "source": "https://anarodriguezpiqu.myportfolio.com/audiovisual-production",
+      "title": "AUDIOVISUAL PRODUCTION",
+      "year": 2026,
+      "paragraphs": [
+        "In this university course, we worked with Adobe Premiere Pro to develop our audiovisual editing skills through a variety of practical assignments. Throughout the course, we explored different formats and editing techniques, learning how to adapt footage, rhythm, and storytelling to the specific goals of each project."
+      ],
+      "cover": {
+        "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e193ad79-6b35-4fa0-9a89-0f53de95d4cb_rwc_125x0x512x401x512.jpg?h=26d2eb667cce8f25e0744738993c5eee",
+        "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/e193ad79-6b35-4fa0-9a89-0f53de95d4cb_rwc_125x0x512x401x512.jpg?h=26d2eb667cce8f25e0744738993c5eee",
+        "local": "assets/audiovisual-production-cover-01.webp",
+        "alt": "",
+        "width": 512,
+        "height": 401,
+        "bytes": 49826,
+        "thumbnail": "assets/audiovisual-production-cover-01-thumb.webp"
+      },
+      "rollover": [
+        {
+          "source": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ddc57ee3-7e85-4c8e-acc9-65c1bed72e1d_rwc_168x0x863x675x863.jpg?h=00bb337787d9ad9d87c5027bdf8587f2",
+          "original": "https://cdn.myportfolio.com/af74eb34-261f-4a0b-bf6d-855838bb0cf4/ddc57ee3-7e85-4c8e-acc9-65c1bed72e1d_rwc_168x0x863x675x863.jpg?h=00bb337787d9ad9d87c5027bdf8587f2",
+          "local": "assets/audiovisual-production-cover-02.webp",
+          "alt": "",
+          "width": 863,
+          "height": 675,
+          "bytes": 163672,
+          "thumbnail": "assets/audiovisual-production-cover-02-thumb.webp"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/SDsn9gypLG_/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "SDsn9gypLG_",
+          "duration": 71.84,
+          "poster": "assets/audiovisual-production-video-01.webp",
+          "width": 640,
+          "height": 360,
+          "caption": "In this exercise, we were asked to edit a selection of provided footage to match the rhythm of a musical track. The objective was to create a dynamic sequence by carefully coordinating the cuts with the music."
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/4ywRqLXdd43/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "4ywRqLXdd43",
+          "duration": 87.48,
+          "poster": "assets/audiovisual-production-video-02.webp",
+          "width": 1280,
+          "height": 720,
+          "caption": "In this exercise, we were asked to create a music video for Cien Gaviotas by Duncan Dhu using the final musical sequence from Shrek. The aim was to synchronise the footage with the song and create a coherent edit that matched its rhythm."
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/2DqQkLxjrUy/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "2DqQkLxjrUy",
+          "duration": 54,
+          "poster": "assets/audiovisual-production-video-03.webp",
+          "width": 640,
+          "height": 360,
+          "caption": "In this exercise, we were asked to create a 50-second video promoting the city to a specific target audience of tourists. We had to source all the footage from the internet, without filming anything ourselves."
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/NTbn2Ju2TE-/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "NTbn2Ju2TE-",
+          "duration": 64,
+          "poster": "assets/audiovisual-production-video-04.webp",
+          "width": 1600,
+          "height": 900,
+          "caption": "In this exercise, we were asked to create a promotional video for the series that MOVISTAR+ would offer during the winter season. We had to combine the provided footage into an engaging promo that captured the attention of potential viewers."
+        },
+        {
+          "src": "https://www-ccv.adobe.io/v1/player/ccv/EyGiy-fmMDY/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+          "title": "Reproductor de vídeo",
+          "id": "EyGiy-fmMDY",
+          "duration": 34,
+          "poster": "assets/audiovisual-production-video-05.webp",
+          "width": 640,
+          "height": 360,
+          "caption": "In this exercise, we were asked to create a 30-second summary of the documentary L'Equip Petit. We had to select the shots that best conveyed the essence of the story, using only the footage provided in class."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In this university course, we worked with Adobe Premiere Pro to develop our audiovisual editing skills through a variety of practical assignments. Throughout the course, we explored different formats and editing techniques, learning how to adapt footage, rhythm, and storytelling to the specific goals of each project."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/SDsn9gypLG_/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "SDsn9gypLG_",
+            "duration": 71.84,
+            "poster": "assets/audiovisual-production-video-01.webp",
+            "width": 640,
+            "height": 360,
+            "caption": "In this exercise, we were asked to edit a selection of provided footage to match the rhythm of a musical track. The objective was to create a dynamic sequence by carefully coordinating the cuts with the music."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "SDsn9gypLG_",
+          "text": "In this exercise, we were asked to edit a selection of provided footage to match the rhythm of a musical track. The objective was to create a dynamic sequence by carefully coordinating the cuts with the music."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/4ywRqLXdd43/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "4ywRqLXdd43",
+            "duration": 87.48,
+            "poster": "assets/audiovisual-production-video-02.webp",
+            "width": 1280,
+            "height": 720,
+            "caption": "In this exercise, we were asked to create a music video for Cien Gaviotas by Duncan Dhu using the final musical sequence from Shrek. The aim was to synchronise the footage with the song and create a coherent edit that matched its rhythm."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "4ywRqLXdd43",
+          "text": "In this exercise, we were asked to create a music video for Cien Gaviotas by Duncan Dhu using the final musical sequence from Shrek. The aim was to synchronise the footage with the song and create a coherent edit that matched its rhythm."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/2DqQkLxjrUy/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "2DqQkLxjrUy",
+            "duration": 54,
+            "poster": "assets/audiovisual-production-video-03.webp",
+            "width": 640,
+            "height": 360,
+            "caption": "In this exercise, we were asked to create a 50-second video promoting the city to a specific target audience of tourists. We had to source all the footage from the internet, without filming anything ourselves."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "2DqQkLxjrUy",
+          "text": "In this exercise, we were asked to create a 50-second video promoting the city to a specific target audience of tourists. We had to source all the footage from the internet, without filming anything ourselves."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/NTbn2Ju2TE-/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "NTbn2Ju2TE-",
+            "duration": 64,
+            "poster": "assets/audiovisual-production-video-04.webp",
+            "width": 1600,
+            "height": 900,
+            "caption": "In this exercise, we were asked to create a promotional video for the series that MOVISTAR+ would offer during the winter season. We had to combine the provided footage into an engaging promo that captured the attention of potential viewers."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "NTbn2Ju2TE-",
+          "text": "In this exercise, we were asked to create a promotional video for the series that MOVISTAR+ would offer during the winter season. We had to combine the provided footage into an engaging promo that captured the attention of potential viewers."
+        },
+        {
+          "type": "video",
+          "video": {
+            "src": "https://www-ccv.adobe.io/v1/player/ccv/EyGiy-fmMDY/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+            "title": "Reproductor de vídeo",
+            "id": "EyGiy-fmMDY",
+            "duration": 34,
+            "poster": "assets/audiovisual-production-video-05.webp",
+            "width": 640,
+            "height": 360,
+            "caption": "In this exercise, we were asked to create a 30-second summary of the documentary L'Equip Petit. We had to select the shots that best conveyed the essence of the story, using only the footage provided in class."
+          }
+        },
+        {
+          "type": "caption",
+          "videoId": "EyGiy-fmMDY",
+          "text": "In this exercise, we were asked to create a 30-second summary of the documentary L'Equip Petit. We had to select the shots that best conveyed the essence of the story, using only the footage provided in class."
+        }
+      ],
+      "captions": [
+        "In this exercise, we were asked to edit a selection of provided footage to match the rhythm of a musical track. The objective was to create a dynamic sequence by carefully coordinating the cuts with the music.",
+        "In this exercise, we were asked to create a music video for Cien Gaviotas by Duncan Dhu using the final musical sequence from Shrek. The aim was to synchronise the footage with the song and create a coherent edit that matched its rhythm.",
+        "In this exercise, we were asked to create a 50-second video promoting the city to a specific target audience of tourists. We had to source all the footage from the internet, without filming anything ourselves.",
+        "In this exercise, we were asked to create a promotional video for the series that MOVISTAR+ would offer during the winter season. We had to combine the provided footage into an engaging promo that captured the attention of potential viewers.",
+        "In this exercise, we were asked to create a 30-second summary of the documentary L'Equip Petit. We had to select the shots that best conveyed the essence of the story, using only the footage provided in class."
+      ]
+    }
+  ],
+  "about": {
+    "title": "About Me",
+    "source": "https://anarodriguezpiqu.myportfolio.com/about-me",
+    "paragraphs": [
+      "I’m a third-year Interactive Product Design student at La Salle, with a strong interest in audiovisual production, photography, video editing, and visual storytelling. I’m passionate about creating visual content, capturing moments, and exploring different ways to communicate ideas and emotions through images and moving pictures.",
+      "Throughout my degree, I’ve had the opportunity to work across a wide range of creative disciplines, including video recording, editing and post-production, photography, graphic design, 3D modelling, animation, and programming. These experiences have allowed me to explore different tools, techniques, and creative processes, helping me discover new interests and develop a versatile approach to visual creation. I’ve worked with software such as Adobe Premiere Pro, After Effects, Photoshop, Illustrator, DaVinci Resolve, ZBrush, and Maya, as well as exploring programming through interactive and digital projects.",
+      "What I enjoy most is the opportunity to experiment, learn, and discover new ways of creating. I’m curious by nature and always interested in trying new techniques, exploring different styles, and stepping outside my comfort zone. Whether I’m editing a video, taking photographs, creating an animation, or developing an interactive project, I enjoy the process of turning an idea into something tangible. I believe that every project, regardless of its scale or outcome, is an opportunity to learn something new, improve my skills, and approach future work from a different perspective.",
+      "Photography and video also play an important role in my personal life. I love documenting the people around me, everyday moments, travels, and experiences that I want to remember. For me, audiovisual creation is not only about the final result, but also about capturing emotions, telling stories, and preserving moments that might otherwise be forgotten. This personal approach influences the way I see and create visual content.",
+      "I consider myself a creative, organised, and adaptable person who enjoys working both independently and as part of a team. I value collaboration, exchanging ideas, and learning from people with different perspectives. I’m detail-oriented, motivated, and always willing to take on new challenges, especially when they allow me to explore something unfamiliar.",
+      "I’m currently looking for opportunities to continue learning, gain practical experience, and discover new areas within the audiovisual and creative industries. I don’t want to limit myself to a single discipline, I want to keep experimenting, combining different skills, and finding new ways to bring ideas to life. I see every new project as a chance to grow creatively and professionally, challenge myself, and discover what I’m capable of creating."
+    ]
+  },
+  "contact": {
+    "source": "https://anarodriguezpiqu.myportfolio.com/contact",
+    "publicEmail": null,
+    "fields": [
+      "Name",
+      "Email Address",
+      "Message"
+    ],
+    "originalProvider": "Adobe Portfolio native contact form"
+  },
+  "downloadSummary": {
+    "total": 94,
+    "ok": 94,
+    "failed": [],
+    "bytes": 15362082,
+    "posters": 16,
+    "thumbnails": 16,
+    "totalAssets": 126,
+    "totalAssetBytes": 16950968
+  }
+}

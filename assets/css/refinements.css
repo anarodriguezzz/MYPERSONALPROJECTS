@@ -1,0 +1,128 @@
+/* Ajustes compartidos de composición y consistencia. */
+.menu-toggle { min-width: 44px; justify-content: center; }
+.page-intro { padding-block: 40px 28px; }
+.page-intro .eyebrow { margin-bottom: 12px; }
+.home-projects { padding-top: 24px; }
+.work-heading { margin-bottom: 22px; }
+.project-top { padding-block: 18px 22px; }
+.breadcrumbs { margin-bottom: 22px; }
+.project-heading .eyebrow { margin-bottom: 15px; }
+.competency-block { padding-block: 18px 22px; }
+.competency-block h2 { margin-bottom: 14px; }
+.intro-grid { min-height: 0; align-items: start; }
+.intro-grid .lead { margin-top: 6px; }
+
+/* Cada fila de competencias comparte título, texto y herramientas. */
+.competency-block { display: flex; flex-direction: column; }
+.competency-block h2 { max-width: none; }
+.competency-tools { margin-top: auto; padding-top: 21px; }
+@supports (grid-template-rows: subgrid) {
+  .competency-block { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; }
+  .competency-tools { margin-top: 21px; padding-top: 0; }
+}
+
+/* Material Girl: formatos originales, encajados como una composición editorial. */
+.material-project-media { display: grid; gap: 24px; }
+.material-project-media .gallery-item { grid-column: auto; }
+.material-project-media .gallery-image-link { aspect-ratio: auto; }
+.material-project-media .gallery-image-link img { width: 100%; height: auto; }
+.material-project-media .video-block { margin-bottom: 0; }
+.material-photo-layout {
+  --material-gap: 18px;
+  display: grid;
+  grid-template-columns: calc(42.857143% - var(--material-gap) * 1.142857) minmax(0, 1fr);
+  gap: var(--material-gap);
+  align-items: start;
+}
+.material-horizontal-stack { display: grid; gap: var(--material-gap); }
+.material-portrait-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--material-gap); }
+
+/* Vídeos a ancho completo, igual que en Motion Graphics. */
+.media-blocks.full-videos { grid-template-columns: 1fr; }
+.full-videos .video-block { grid-column: auto; }
+.mapping-videos { padding-bottom: 25px; }
+
+/* Vídeo y descripción de audiovisual caben juntos en la pantalla. */
+.media-blocks.captioned-videos { display: grid; grid-template-columns: 1fr; gap: 40px; }
+.captioned-videos .video-block {
+  width: min(100%, 1040px, calc((100svh - 200px) * 1.777778));
+  margin-inline: auto;
+  margin-bottom: 0;
+}
+.captioned-videos .video-caption { display: block; margin-top: 16px; }
+.captioned-videos .caption-copy { max-width: none; font-size: 1rem; line-height: 1.65; }
+.captioned-videos .video-caption > a { display: inline-block; margin-top: 10px; }
+
+/* Volver permanece en la misma posición en todas las fichas. */
+.breadcrumbs .project-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+}
+.project-back svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+.project-back:hover { color: var(--teal); }
+.project-back:hover svg { transform: translateX(-3px); }
+
+/* Una flecha discreta aparece al avanzar por las páginas largas. */
+.back-to-top {
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 15;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--muted);
+  transition: color .2s;
+}
+.back-to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+.back-to-top:hover { color: var(--ink); }
+.back-to-top:hover svg { transform: translateY(-2px); }
+.dialog-open .back-to-top { visibility: hidden; }
+
+/* Siguiente proyecto: imagen completa en un formato compacto. */
+.next-project { grid-template-columns: minmax(0, 1fr) clamp(120px, 22vw, 280px); gap: 44px; padding-block: 32px 38px; }
+.next-project .eyebrow { margin-bottom: 12px; }
+.next-project h2 { font-size: clamp(1.3rem, 2.2vw, 2rem); line-height: 1.16; margin-bottom: 16px; }
+.next-project .pill { min-height: 44px; padding: 10px 14px; font-size: .875rem; }
+.next-project-image { overflow: hidden; background: var(--wash); }
+.next-project img { width: 100%; height: auto; aspect-ratio: 1.28; object-fit: contain; transition: transform .35s; }
+.next-project-image:hover img { transform: scale(1.015); }
+
+@media (max-width: 900px) {
+  .page-intro { padding-block: 18px 12px; }
+  .intro-grid { min-height: 0; gap: 18px; }
+  .intro-grid .lead { margin-top: 0; }
+  .next-project { gap: 30px; }
+}
+@media (max-width: 680px) {
+  .page-intro { padding-block: 16px 10px; }
+  .intro-grid { min-height: 0; gap: 16px; }
+  .material-project-media { gap: 15px; }
+  .material-photo-layout { --material-gap: 12px; grid-template-columns: 1fr; }
+  .material-horizontal-stack { grid-template-columns: 1fr; }
+  .mapping-videos { padding-bottom: 20px; }
+  .captioned-videos .video-block { width: 100%; }
+  .media-blocks.captioned-videos { gap: 34px; }
+  .next-project { gap: 18px; }
+}
+@media print {
+  .captioned-videos .video-block { width: 100%; }
+  .back-to-top { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-back svg, .back-to-top svg { transition: none; }
+  .project-back:hover svg, .back-to-top:hover svg { transform: none; }
+}

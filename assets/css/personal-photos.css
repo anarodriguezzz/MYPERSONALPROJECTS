@@ -1,0 +1,134 @@
+/* Recuerdos personales: el color cambia, la retícula se mantiene. */
+.personal-memories {
+  --memory-pink: #9a3d68;
+  --memory-blush: #f2dce6;
+  padding-block: 40px 64px;
+  border-top: 1px solid var(--line);
+}
+.memories-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.memories-heading .eyebrow { margin-bottom: 12px; }
+.memories-title {
+  max-width: 720px;
+  font-size: clamp(1.65rem, 2.6vw, 2.35rem);
+  line-height: 1.2;
+}
+.memories-title em {
+  position: relative;
+  display: inline-block;
+  color: var(--memory-pink);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -.035em;
+}
+.memories-title em::after {
+  content: '';
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -.08em;
+  height: .11em;
+  border-bottom: 2px solid currentColor;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+  opacity: .6;
+}
+.memories-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 40px) / 3);
+  align-items: stretch;
+  gap: 20px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--memory-pink) var(--wash);
+  padding: 16px 0 15px;
+  margin: 0;
+  list-style: none;
+}
+.memory-card { min-width: 0; scroll-snap-align: start; }
+.memory-print {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  height: 100%;
+  padding: 11px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 3px 0 #163b4006;
+}
+.memory-print::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: -7px;
+  left: 50%;
+  width: 56px;
+  height: 18px;
+  background: #f2dce6e6;
+  border-inline: 1px solid #a93b6320;
+  transform: translateX(-50%) rotate(-4deg);
+  pointer-events: none;
+}
+.memory-card:nth-child(3n + 2) .memory-print::before { transform: translateX(-50%) rotate(5deg); }
+.memory-card:nth-child(3n) .memory-print::before { transform: translateX(-50%) rotate(-1deg); }
+.memory-image {
+  display: flex;
+  align-items: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #e4ebea;
+}
+.memory-image img { width: 100%; height: 100%; object-fit: contain; }
+.memory-print:hover { border-color: var(--memory-pink); }
+.memory-print:focus-visible { outline-color: var(--memory-pink); outline-offset: 3px; }
+.memories-footer { display: flex; justify-content: flex-end; align-items: center; gap: 20px; margin-top: 14px; }
+.memories-controls { display: none; align-items: center; gap: 12px; flex-shrink: 0; }
+.personal-memories[data-memory-ready] .memories-controls { display: flex; }
+.memories-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 9px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: .8125rem;
+}
+.memories-controls button svg { display: block; width: 24px; height: 24px; stroke-width: 1.4; }
+.lightbox-controls .memory-lightbox-arrow { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 9px; border: 0; border-radius: 0; background: transparent; }
+.memory-lightbox-arrow svg { display: block; width: 24px; height: 24px; stroke-width: 1.4; }
+.lightbox-controls .memory-lightbox-arrow:hover { background: transparent; opacity: .7; }
+.memories-controls button:hover:not(:disabled) { color: var(--memory-pink); }
+.memories-controls button:focus-visible { outline: 2px solid var(--memory-pink); outline-offset: 2px; }
+.memories-controls button:disabled { opacity: .4; }
+.memory-position { min-width: 70px; text-align: center; color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) {
+  .memories-track { grid-auto-columns: calc((100% - 20px) / 2); }
+}
+@media (max-width: 600px) {
+  .personal-memories { padding-block: 30px 40px; }
+  .memories-heading { margin-bottom: 16px; }
+  .memories-track { grid-auto-columns: 88%; gap: 14px; }
+  .memories-footer { justify-content: flex-end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .memories-track { scroll-behavior: auto; }
+}
+@media print {
+  .memories-track { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; }
+  .memory-card { break-inside: avoid; }
+  .memories-footer { display: none; }
+}

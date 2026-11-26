@@ -1,0 +1,38 @@
+/* Formulario propio. Comparte los márgenes, colores y tipografía del portfolio. */
+.contact-form-section { padding-block: 0 66px; }
+.contact-form { width: 100%; }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 23px 28px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.contact-field { min-width: 0; }
+.contact-field-wide { grid-column: 1 / -1; }
+.contact-field label { display: block; margin-bottom: 8px; font-size: .9375rem; font-weight: 500; line-height: 1.5; }
+.contact-field input,
+.contact-field textarea { display: block; width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 2px; padding: 12px 15px; background: var(--surface); color: var(--ink); font-size: 1rem; line-height: 1.6; }
+.contact-field input { min-height: 50px; }
+.contact-field textarea { min-height: 176px; resize: vertical; }
+.contact-field input:hover,
+.contact-field textarea:hover { border-color: var(--muted); }
+.contact-field input:focus,
+.contact-field textarea:focus { border-color: var(--teal); outline: 2px solid var(--teal); outline-offset: 2px; }
+.contact-fields:disabled { opacity: .65; }
+.contact-trap { display: none; }
+.contact-form-actions { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 27px; }
+.contact-submit { min-width: 178px; }
+.contact-submit:disabled { opacity: .72; cursor: wait; }
+.contact-form-note { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.contact-form-status { margin-top: 24px; padding: 14px 16px; border: 1px solid var(--line); color: var(--ink); font-size: 1rem; line-height: 1.65; background: var(--wash); }
+.contact-form-status[data-state='error'],
+.contact-form-status[data-state='activation'] { border-color: #ad5c49; background: #f3e8e4; color: #65372c; }
+.contact-error-link { margin-top: 12px; font-size: .875rem; color: var(--muted); }
+.contact-error-link a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.contact-local-note { margin: 0 0 26px; padding: 14px 16px; border: 1px solid var(--line); background: var(--wash); font-size: .9375rem; line-height: 1.65; }
+.contact-recovery { display: flex; align-items: center; gap: 18px; margin-top: 16px; }
+.contact-recovery p { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.contact-recovery .button { flex: 0 0 auto; }
+.contact-local-note[hidden], .contact-recovery[hidden] { display: none; }
+@media (max-width: 680px) {
+  .contact-form-section { padding-bottom: 48px; }
+  .contact-fields { grid-template-columns: 1fr; gap: 21px; }
+  .contact-form-actions { flex-direction: column; align-items: flex-start; gap: 15px; margin-top: 23px; }
+  .contact-field textarea { min-height: 168px; }
+  .contact-recovery { flex-direction: column; align-items: flex-start; gap: 12px; }
+}

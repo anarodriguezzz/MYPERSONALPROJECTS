@@ -1,0 +1,62 @@
+{
+  "galleryDefaults": {
+    "mum": 1,
+    "friends": 3,
+    "modelado-3d": 3,
+    "videomapping": 3
+  },
+  "galleryOptions": [
+    1,
+    2,
+    3
+  ],
+  "removedFromDisplayedGallery": [],
+  "swappedCoverAndHover": [
+    "modelado-3d",
+    "animacion-3d",
+    "material-girl",
+    "mum",
+    "friends"
+  ],
+  "contactEmail": "anarodriguezpiqueras@gmail.com",
+  "contactProvider": "FormSubmit",
+  "requiresOwnerEmailActivation": true,
+  "originalInventory": "source-inventory.json",
+  "restoredToDisplayedGallery": [
+    "snake-02.webp"
+  ],
+  "galleryControlStyle": "thin column outlines with selected underline",
+  "translatedProjectTitles": {
+    "3D Modeling": "Modelado 3D",
+    "3D Animation": "Animación 3D",
+    "Audiovisual Production": "Producción audiovisual"
+  },
+  "universityContextAdded": [
+    "mum",
+    "motion-graphics",
+    "animacion-3d"
+  ],
+  "personalPhotoOrder": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    3,
+    9
+  ],
+  "projectBackNavigation": "same-site history with projects-list fallback",
+  "mumDesktopGalleryMaxWidth": 1100,
+  "backToTop": "shared arrow shown after scrolling; translated labels and reduced-motion support",
+  "projectCardHoverLabel": false,
+  "borderlessNavigation": [
+    "project-back",
+    "personal-album-arrows"
+  ],
+  "aboutInterests": [
+    "interactive products",
+    "UX"
+  ]
+}

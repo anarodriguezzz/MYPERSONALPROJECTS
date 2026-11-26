@@ -1,0 +1,86 @@
+/* Selector de fotografías por fila.
+   Cargar después de styles.css. No modifica la separación ni los vídeos. */
+.gallery-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.gallery-column-options {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 4px;
+  align-items: center;
+}
+.gallery-column-options button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 9px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  line-height: 1;
+  transition: color .15s;
+}
+.gallery-layout-icon {
+  display: block;
+  width: 26px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.15;
+  pointer-events: none;
+}
+.gallery-column-options button::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: calc(50% - 10px);
+  width: 20px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity .15s;
+}
+.gallery-column-options button:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.gallery-column-options button[aria-pressed='true'],
+.gallery-column-options button:hover { color: var(--ink); }
+.gallery-column-options button[aria-pressed='true']::after { opacity: 1; }
+
+/* La selección se respeta también en móvil: 3 significa siempre 3.
+   Con JavaScript desactivado sigue aplicándose el valor inicial del HTML. */
+.media-blocks.uniform-gallery[data-photo-grid] {
+  --photo-columns: 3;
+  grid-template-columns: repeat(var(--photo-columns), minmax(0, 1fr));
+  max-width: none;
+  margin-inline: auto;
+}
+.media-blocks.uniform-gallery[data-photo-grid][data-default-columns='1'] { --photo-columns: 1; }
+.media-blocks.uniform-gallery[data-photo-grid][data-default-columns='2'] { --photo-columns: 2; }
+.media-blocks.uniform-gallery[data-photo-grid] > .gallery-item { grid-column: auto; }
+.media-blocks.uniform-gallery[data-photo-grid] .gallery-image-link { width: 100%; }
+.media-blocks.uniform-gallery[data-photo-grid] .gallery-image-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Mum: una escala algo más contenida; la barra comparte los bordes de la serie.
+   En tablet y móvil se conserva todo el ancho disponible. */
+@media (min-width: 1100px) {
+  .mum-gallery .gallery-toolbar,
+  .mum-gallery .media-blocks.uniform-gallery[data-photo-grid] { max-width: 1100px; }
+}
+@media (max-width: 680px) {
+  .gallery-toolbar { gap: 10px; margin-bottom: 18px; padding-bottom: 14px; }
+}
+@media print {
+  .gallery-toolbar { display: none; }
+}

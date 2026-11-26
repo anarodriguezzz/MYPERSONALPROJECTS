@@ -1,0 +1,234 @@
+{
+  "title": {
+    "es": "Soy la que siempre lleva algo rosa.",
+    "en": "I’m the one who always wears something pink."
+  },
+  "photos": [
+    {
+      "number": 1,
+      "original": "IMG_0233.JPG",
+      "original_dimensions": [
+        2048,
+        1365
+      ],
+      "original_sha256": "a905c91857ef479b8a1e5a199f1a3ee05fdc62c3e303270d87ffc23487c47e3e",
+      "alt": {
+        "es": "Fotografía de infancia: gafas rosas y un peluche junto a la cara.",
+        "en": "A childhood photograph with pink glasses and a plush toy beside the face."
+      },
+      "full": {
+        "path": "assets/images/about-01.webp",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 81312
+      },
+      "thumbnail": {
+        "path": "assets/images/about-01-thumb.webp",
+        "width": 900,
+        "height": 600,
+        "bytes": 28362
+      }
+    },
+    {
+      "number": 2,
+      "original": "IMG_0054.JPG",
+      "original_dimensions": [
+        2048,
+        1536
+      ],
+      "original_sha256": "f9ecdc674744845c01a43fe52cebb2e3be8d798125acaa7f82a827c9544b3d5c",
+      "alt": {
+        "es": "Dos personas junto al mar al atardecer; una lleva un vestido rosa.",
+        "en": "Two people by the sea at sunset, one wearing a pink dress."
+      },
+      "full": {
+        "path": "assets/images/about-02.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 152002
+      },
+      "thumbnail": {
+        "path": "assets/images/about-02-thumb.webp",
+        "width": 900,
+        "height": 675,
+        "bytes": 54532
+      }
+    },
+    {
+      "number": 3,
+      "original": "IMG_0442.JPG",
+      "original_dimensions": [
+        1600,
+        1200
+      ],
+      "original_sha256": "e28c5ef099883fa5a35fbb13761adf9951b86d9dc06239dc25e70ebd53f73746",
+      "alt": {
+        "es": "Una niña con gafas de nadar rosas, una pelota y una colchoneta rosa en el agua.",
+        "en": "A child with pink swimming goggles, a ball and a pink float in the water."
+      },
+      "full": {
+        "path": "assets/images/about-04.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 177964
+      },
+      "thumbnail": {
+        "path": "assets/images/about-04-thumb.webp",
+        "width": 900,
+        "height": 675,
+        "bytes": 63330
+      }
+    },
+    {
+      "number": 4,
+      "original": "abb20516-129d-4e0d-8c30-ad6b611ff329.JPG",
+      "original_dimensions": [
+        1600,
+        1195
+      ],
+      "original_sha256": "5972f4d9ea05a0c38949845ae3cb47adfd0259756cee59a6478c316e6fe16ee8",
+      "alt": {
+        "es": "Tres personas celebran un cumpleaños alrededor de una tarta; la niña lleva rosa.",
+        "en": "Three people celebrate a birthday around a cake; the girl is wearing pink."
+      },
+      "full": {
+        "path": "assets/images/about-05.webp",
+        "width": 1600,
+        "height": 1195,
+        "bytes": 225486
+      },
+      "thumbnail": {
+        "path": "assets/images/about-05-thumb.webp",
+        "width": 900,
+        "height": 672,
+        "bytes": 71954
+      }
+    },
+    {
+      "number": 5,
+      "original": "IMG_3114.JPG",
+      "original_dimensions": [
+        2048,
+        1536
+      ],
+      "original_sha256": "138cdfa35367dd82630e72046004f4eace19755d0a59aa61fc1abf97a22a735e",
+      "alt": {
+        "es": "Retrato nocturno de una joven con una flor rosa en el pelo.",
+        "en": "An evening portrait of a young woman with a pink flower in her hair."
+      },
+      "full": {
+        "path": "assets/images/about-06.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 47568
+      },
+      "thumbnail": {
+        "path": "assets/images/about-06-thumb.webp",
+        "width": 900,
+        "height": 675,
+        "bytes": 17694
+      }
+    },
+    {
+      "number": 6,
+      "original": "IMG_9178.jpg",
+      "original_dimensions": [
+        2048,
+        1365
+      ],
+      "original_sha256": "b5fe32a55356abded781b3dad0b4369306061ca6787bb7f8a02ad190019beacc",
+      "alt": {
+        "es": "Una niña con pijama rosa sostiene un gato; a su lado hay un niño y dos perros.",
+        "en": "A girl in pink pyjamas holds a cat beside a boy and two dogs."
+      },
+      "full": {
+        "path": "assets/images/about-07.webp",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 96482
+      },
+      "thumbnail": {
+        "path": "assets/images/about-07-thumb.webp",
+        "width": 900,
+        "height": 600,
+        "bytes": 36004
+      }
+    },
+    {
+      "number": 7,
+      "original": "5f1ca93b-557b-4d29-908f-bc472cbff3f9.JPG",
+      "original_dimensions": [
+        1600,
+        1066
+      ],
+      "original_sha256": "1ba1d86d226a2b4fa00d29a45231809583a468c3cd0c269f48c165b7496e0a74",
+      "alt": {
+        "es": "Dos niños con gafas posan con fundas de instrumentos; la niña lleva mangas rosas.",
+        "en": "Two children with glasses pose with instrument cases; the girl has pink sleeves."
+      },
+      "full": {
+        "path": "assets/images/about-08.webp",
+        "width": 1600,
+        "height": 1066,
+        "bytes": 156014
+      },
+      "thumbnail": {
+        "path": "assets/images/about-08-thumb.webp",
+        "width": 900,
+        "height": 600,
+        "bytes": 64674
+      }
+    },
+    {
+      "number": 8,
+      "original": "IMG_0126.JPG",
+      "original_dimensions": [
+        2048,
+        1536
+      ],
+      "original_sha256": "5f3e3b2c79be606e591475e24069e0beff4b3ec5b83d9aa45faa3b4c07bb7b2f",
+      "alt": {
+        "es": "Una excursionista con camiseta rosa en un paisaje de montaña.",
+        "en": "A hiker in a pink top in a rocky mountain landscape."
+      },
+      "full": {
+        "path": "assets/images/about-03.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 488864
+      },
+      "thumbnail": {
+        "path": "assets/images/about-03-thumb.webp",
+        "width": 900,
+        "height": 675,
+        "bytes": 157116
+      }
+    },
+    {
+      "number": 9,
+      "original": "P7310076.JPG",
+      "original_dimensions": [
+        2048,
+        1536
+      ],
+      "original_sha256": "3250aaf0ebf258e2fd2f40c118b35d38cdb63ab55f3c16ff939e012c2e9e434c",
+      "alt": {
+        "es": "Dos niños sonríen mientras se cepillan los dientes; ella lleva un pijama con dibujos rosas.",
+        "en": "Two children smile while brushing their teeth; the girl wears pink-patterned pyjamas."
+      },
+      "full": {
+        "path": "assets/images/about-09.webp",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 232316
+      },
+      "thumbnail": {
+        "path": "assets/images/about-09-thumb.webp",
+        "width": 900,
+        "height": 675,
+        "bytes": 76078
+      }
+    }
+  ],
+  "processing": "EXIF orientation, proportional resizing, RGB conversion and WebP compression only. No crops or retouching. Originals remain unchanged."
+}

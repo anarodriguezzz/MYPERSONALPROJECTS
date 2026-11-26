@@ -1,0 +1,49 @@
+ANA RODRÍGUEZ PIQUERAS · EMPIEZA AQUÍ
+
+ABRIR LA VERSIÓN NUEVA
+1. Descomprime el ZIP COMPLETO en una carpeta NUEVA. Conserva la anterior aparte.
+2. En Visual Studio Code, entra en Archivo > Abrir carpeta y elige la carpeta ana-portfolio recién descomprimida.
+3. Comprueba que dentro ves index.html y las carpetas assets y proyectos.
+4. En Extensiones, instala Live Server, de Ritwick Dey, si todavía no lo tienes.
+5. Haz clic derecho en index.html > Open with Live Server.
+6. La dirección del navegador debe empezar por http://127.0.0.1 o http://localhost. Edita en VS Code y guarda para ver los cambios.
+
+No abras el HTML dentro del ZIP. Hacer doble clic en el HTML da una vista básica, pero NO sirve para probar el formulario: usa Live Server o la web publicada.
+Si ves el diseño antiguo, cierra esa pestaña y abre index.html desde la carpeta NUEVA con Live Server.
+
+CONTACTO: ACTIVAR EL ENVÍO A TU GMAIL
+1. Publica la web siguiendo README.md y abre Contacto desde su dirección de Vercel.
+2. Rellena los cuatro campos y envía un mensaje de prueba; puede ser corto.
+3. Busca un correo de FormSubmit en anarodriguezpiqueras@gmail.com. Revisa también Spam.
+4. Abre el correo y pulsa Activate Form.
+5. Vuelve a Contacto, envía una SEGUNDA prueba y comprueba que llega a Gmail.
+
+Si aparece Continuar el envío, puedes pulsarlo para completar el envío en FormSubmit con los datos que ya has escrito. También tienes el correo siempre visible como alternativa.
+No se ha enviado ninguna prueba real ni se ha activado el correo durante la preparación del proyecto. Si ya publicaste y activaste, pero sigue fallando, guarda la URL y el mensaje exacto del error.
+
+GALERÍAS Y FOTOS
+- Mum empieza con una foto por fila; Friends, Modelado 3D y Videomapping, con tres.
+- Tres iconos muestran las vistas de una, dos o tres columnas. Los iconos son de contorno fino y una pequeña línea indica la opción elegida. El tamaño rellena el ancho disponible, también en móvil; no hay controles de tamaño ni separación.
+- Videomapping vuelve a incluir la foto de la fachada. Los proyectos muestran 78 fotos y conservan sus 16 vídeos.
+- Material Girl combina sus ocho imágenes en un mosaico; Animación 3D tiene vídeos a todo el ancho; Producción audiovisual usa vídeos más compactos.
+- Sobre mí incluye las nueve fotos personales en «Soy la que siempre lleva algo rosa», sin comentarios bajo las fotos y con dos flechas para recorrerlas. El orden respecto a la versión anterior es 1, 2, 4, 5, 6, 7, 8, 3, 9.
+- Las ocho fichas incluyen Volver sin recuadro; Sigue explorando utiliza una miniatura más pequeña y completa.
+- ES / EN también traduce los títulos Modelado 3D, Animación 3D y Producción audiovisual. Mum, Motion Graphics y Animación 3D indican Universidad.
+
+ÚLTIMOS AJUSTES
+- Mum tiene un ancho algo menor en ordenador y conserva las vistas de 1, 2 y 3 fotos por fila.
+- Las flechas del álbum ya no tienen recuadro.
+- Una flecha pequeña permite volver arriba tras bajar por las páginas largas.
+- Las tarjetas cambian de imagen al pasar el ratón, sin mostrar «Ver proyecto».
+- Inicio utiliza «Ir a mis proyectos» / «Go to my projects».
+- Sobre mí incluye productos interactivos y UX, y ya no muestra «un color, muchas historias».
+
+EDITAR Y PUBLICAR
+- Textos: los archivos HTML correspondientes.
+- Estilos generales: assets/css/styles.css. Ajustes de esta revisión: assets/css/refinements.css.
+- Galerías: assets/js/gallery-layout.js y assets/css/gallery-layout.css.
+- Álbum personal: assets/js/personal-photos.js y assets/css/personal-photos.css.
+- Formulario: contacto.html, assets/js/contact.js y assets/css/contact.css.
+- Para cambiar la vista inicial de una galería, consulta README.md.
+- Si prefieres Node.js, ejecuta npm run dev y abre http://localhost:3000.
+- Los pasos completos de publicación en Vercel están en README.md.
