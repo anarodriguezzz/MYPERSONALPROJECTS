@@ -1,6 +1,10 @@
 /* UX/UI: usa project-heading, project-story, project-gallery-section y next-project
    del CSS original. Solo se definen los elementos específicos de esta ficha. */
+.ux-card .card-media { background: white; }
 .ux-card .card-media img { object-fit: contain; }
+/* Solo las galerias UX: el fondo neutro respeta los documentos originales. */
+.ux-project .project-gallery-section .gallery-image-link { background: #fff; }
+.ux-case + .ux-case { padding-top: clamp(24px, 3vw, 40px); }
 .ux-case-nav { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 24px; font-size: .9375rem; }
 .ux-case-nav a { display: inline-flex; gap: 7px; align-items: center; padding-block: 5px; }
 .ux-case-nav a:hover { color: var(--teal); }
@@ -9,16 +13,19 @@
 .ux-pending { font-size: .875rem; color: var(--muted); }
 .ux-media { max-width: 980px; }
 .ux-gallery-toolbar { justify-content: space-between; margin-top: 32px; }
-.ux-gallery-toolbar h3 { font-size: 1.4rem; }
+.ux-gallery-toolbar h3,
+.ux-process-copy h3 { font-size: 1.125rem; font-weight: 500; letter-spacing: -.015em; line-height: 1.4; }
 .ux-process + .ux-process { margin-top: 32px; }
 .ux-process:first-child .ux-process-copy { border-top: 0; padding-top: 0; }
 .ux-process:last-child .ux-process-copy { padding-bottom: 0; }
 .ux-pair .gallery-image-link { aspect-ratio: 16 / 10; }
 .ux-pair .gallery-image-link img { height: 100%; object-fit: contain; }
+/* Los dos customer journeys se recortan por igual, solo por sus margenes vacios. */
+.ux-journey-grid .gallery-image-link { aspect-ratio: 1850 / 958; }
 .ux-media figcaption { margin-top: 15px; font-size: .875rem; line-height: 1.8; color: var(--muted); }
 @media (max-width: 680px) {
   .ux-case-nav { gap: 5px 16px; }
   .ux-gallery-toolbar { margin-top: 24px; gap: 8px; flex-wrap: wrap; }
-  .ux-gallery-toolbar h3 { font-size: 1.2rem; }
+  .ux-gallery-toolbar h3, .ux-process-copy h3 { font-size: 1.0625rem; }
   .ux-process + .ux-process { margin-top: 24px; }
 }

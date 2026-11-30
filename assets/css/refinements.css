@@ -129,7 +129,7 @@
 
 /* Fichas: Volver siempre visible bajo la cabecera principal.
    Conserva la posición inicial, los márgenes y el estilo de las flechas. */
-html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 62px + 24px); }
+html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 69px + 24px); }
 .has-project-back-bar .project-top { padding-block-start: 22px; }
 .project-back-bar {
   position: sticky;
@@ -138,7 +138,7 @@ html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 62px
   background: var(--paper);
   padding-top: 18px;
 }
-.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; }
+.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 .project-back-bar .project-back { flex-shrink: 0; }
 .project-back-bar .breadcrumbs > span:last-child { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media print {
