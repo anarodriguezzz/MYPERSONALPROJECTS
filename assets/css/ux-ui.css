@@ -8,7 +8,7 @@
 
 .ux-card .card-link:hover .card-media img:first-child,
 .ux-card .card-link:hover .card-media .rollover {
-    transform: scale(1.20);
+    transform: scale(1.25);
 }
 /* Solo las galerias UX: el fondo neutro respeta los documentos originales. */
 .ux-project .project-gallery-section .gallery-image-link { background: #fff; }
