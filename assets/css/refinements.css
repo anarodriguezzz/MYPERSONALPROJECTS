@@ -225,3 +225,21 @@ html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 69px
         --header-height: 54px;
     }
 }
+
+/* Reducir videos de proyectos */
+
+body[data-title-en^="Motion Graphics"] .video-block,
+body[data-title-en^="Videomapping"] .video-block,
+body[data-title-en^="Material Girl"] .video-block {
+    width: 85%;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+@media (max-width: 680px) {
+    body[data-title-en^="Motion Graphics"] .video-block,
+    body[data-title-en^="Videomapping"] .video-block,
+    body[data-title-en^="Material Girl"] .video-block {
+        width: 100%;
+    }
+}
