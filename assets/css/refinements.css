@@ -245,3 +245,10 @@ body[data-title-en^="Material Girl"] .video-block {
         width: 100%;
     }
 }
+
+.next-project img[src*="ux-ui/"] {
+    width: 100%;
+    aspect-ratio: 1.28;
+    object-fit: cover;
+    object-position: center;
+}
