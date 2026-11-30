@@ -136,9 +136,9 @@ html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 69px
   top: var(--header-height);
   z-index: 45;
   background: var(--paper);
-  padding-top: 10px;
+  padding-top: 8px;
 }
-.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .project-back-bar .project-back { flex-shrink: 0; }
 .project-back-bar .breadcrumbs > span:last-child { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media print {
@@ -154,4 +154,19 @@ html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 69px
 
 .project-back-bar .project-next-link:hover svg {
     transform: translateX(3px);
+}
+
+.project-back-bar [data-project-back] {
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.project-back-bar [data-project-back] span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.project-back-bar [data-project-back] svg {
+    flex-shrink: 0;
 }

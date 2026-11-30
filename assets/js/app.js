@@ -105,16 +105,51 @@
   }
 
   // Volver a la página anterior del portfolio; una entrada directa vuelve al listado.
-  all('[data-project-back]').forEach(link => link.addEventListener('click', event => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    try {
-      const previous = new URL(doc.referrer);
-      if (previous.origin === location.origin && previous.href !== location.href && history.length > 1) {
-        event.preventDefault();
-        history.back();
-      }
-    } catch { /* El href sigue funcionando sin historial o al abrir archivos locales. */ }
-  }));
+  // Navegación al proyecto anterior
+const projectOrder = [
+    ['material-girl.html', 'Material Girl', 'Material Girl'],
+    ['mum.html', 'Mum', 'Mum'],
+    ['friends.html', 'Friends', 'Friends'],
+    ['modelado-3d.html', 'Modelado 3D', '3D Modeling'],
+    ['videomapping.html', 'Videomapping', 'Videomapping'],
+    ['motion-graphics.html', 'Motion Graphics', 'Motion Graphics'],
+    ['animacion-3d.html', 'Animación 3D', '3D Animation'],
+    ['produccion-audiovisual.html', 'Producción audiovisual', 'Audiovisual Production'],
+    ['ux-ui.html', 'User Experience', 'User Experience']
+];
+
+const currentProject = location.pathname.split('/').pop();
+const currentIndex = projectOrder.findIndex(
+    project => project[0] === currentProject
+);
+
+const backLink = one('[data-project-back]');
+
+if (backLink && currentIndex !== -1) {
+    const previous = projectOrder[
+        (currentIndex - 1 + projectOrder.length) % projectOrder.length
+    ];
+
+    backLink.href = previous[0];
+
+    one('[data-lang="es"]', backLink).textContent =
+        'Volver / ' + previous[1];
+
+    one('[data-lang="en"]', backLink).textContent =
+        'Back / ' + previous[2];
+
+    backLink.dataset.labelEs = 'Volver a ' + previous[1];
+    backLink.dataset.labelEn = 'Back to ' + previous[2];
+
+    backLink.setAttribute(
+        'aria-label',
+        language === 'en'
+            ? backLink.dataset.labelEn
+            : backLink.dataset.labelEs
+    );
+
+    all('.breadcrumbs > span').forEach(span => span.remove());
+}
 
   // Solo aparece tras desplazarse; vuelve al inicio y deja el foco en la cabecera.
   let topFrame = 0;
