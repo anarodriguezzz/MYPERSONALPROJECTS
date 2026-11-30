@@ -191,19 +191,69 @@ if (backLink && currentIndex !== -1) {
     window.addEventListener('hashchange', () => filterProjects(location.hash.slice(1) || 'all', false));
   }
 
-  // Se carga cada reproductor Adobe solo al solicitarlo. Sin autoplay con sonido.
-  all('.video-launch').forEach(button => button.addEventListener('click', () => {
-    const frame = doc.createElement('iframe');
-    frame.src = button.dataset.videoSrc;
-    frame.title = button.dataset[language === 'en' ? 'labelEn' : 'labelEs'];
-    frame.allow = 'fullscreen; picture-in-picture; encrypted-media';
-    frame.allowFullscreen = true;
-    frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    frame.setAttribute('tabindex', '0');
-    button.parentElement.replaceChildren(frame);
-    frame.focus();
-    announce('Reproductor cargado. Pulsa reproducir para ver el vídeo.', 'Player loaded. Press play to watch the video.');
-  }));
+// Reproductores de YouTube
+
+const youtubeVideos = {
+    'QB-bNFaScVJ': 'nDIHro_OFEU', // Material Girl
+    'TJLKyehHP3R': 'j84QfHSv7H4', // Verano 2020
+    '6q5tQoJRhuu': 'l26p7lqaN0M', // Mami
+    '2fJRqMxRBGA': 'GhqnzMQrmUk', // Snake
+    'MufcF_GCfLg': '1KYtz7RAT_Y', // Fachada
+    'Po6A3y796tI': 'fs4ekVbJLlw', // Fotosintesis
+    'DzUHbvUqBnZ': 'FIngn44ozqg', // Abeja
+    '4IeRnyG3425': 'q1I45TYkdr0', // Puppet
+    'EyGiy-fmMDY': 'Mz_IHrFm9Bg', // Equip
+    '2DqQkLxjrUy': 'oYhF642wjV0', // I Love BCN
+    '4ywRqLXdd43': 'LTxk1YmCxwE', // Shrek
+    'NTbn2Ju2TE-': 'gCRBQjYfEPU', // Promo
+    'SDsn9gypLG_': '3RxHPzAH0yE', // MotoGP
+    'Gfig77Pwvae': 'eNKC9kfAmAg', // Walk
+    'L5j-Sr7yIGI': 'HTDf-_oIxpw', // Bola
+    '4cqwaaLQqiP': 'DVZwJAYLXmc'  // Pendulum
+};
+
+all('.video-launch').forEach(button => {
+
+    const oldId = button.dataset.videoSrc
+        ?.match(/\/ccv\/([^/]+)\/embed/)?.[1];
+
+    const videoId = youtubeVideos[oldId];
+
+    if (!videoId) return;
+
+    const link = button.closest('.video-block')
+        ?.querySelector('.video-caption a');
+
+    if (link) {
+        link.href = 'https://youtu.be/' + videoId;
+    }
+
+    button.addEventListener('click', () => {
+
+        const frame = doc.createElement('iframe');
+
+        frame.src =
+            'https://www.youtube-nocookie.com/embed/' +
+            videoId + '?autoplay=1&rel=0';
+
+        frame.title = button.getAttribute('aria-label');
+
+        frame.allow =
+            'autoplay; encrypted-media; fullscreen; picture-in-picture';
+
+        frame.allowFullscreen = true;
+
+        frame.referrerPolicy =
+            'strict-origin-when-cross-origin';
+
+        frame.setAttribute('tabindex', '0');
+
+        button.parentElement.replaceChildren(frame);
+
+        frame.focus();
+
+    });
+});
 
   // Visor fotográfico nativo: foco contenido en el diálogo, Escape y teclas laterales.
   const lightbox = one('#lightbox');
