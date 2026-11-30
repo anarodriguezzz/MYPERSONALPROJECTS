@@ -258,3 +258,26 @@ if (backLink && currentIndex !== -1) {
   all('[data-contact-fallback]').forEach(element => { element.hidden = validEmail; });
   all('[data-contact-direct]').forEach(element => { element.hidden = !validEmail; });
 })();
+
+// Compactar el menu al bajar por los proyectos
+
+(() => {
+    const root = document.documentElement;
+
+    if (!root.classList.contains('has-project-back-bar')) return;
+
+    function updateHeader() {
+        const y = window.scrollY;
+
+        if (y > 140) {
+            root.classList.add('project-header-compact');
+        } else if (y < 40) {
+            root.classList.remove('project-header-compact');
+        }
+    }
+
+    window.addEventListener('scroll', updateHeader, { passive: true });
+    window.addEventListener('pageshow', updateHeader);
+
+    updateHeader();
+})();
