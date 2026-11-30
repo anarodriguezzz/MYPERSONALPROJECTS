@@ -81,6 +81,18 @@
   });
   window.matchMedia('(min-width: 901px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
+  // Barra Volver fija bajo la navegación, solo en fichas de proyectos.
+  const projectBreadcrumb = one('.project-page .project-top > .breadcrumbs');
+  const projectMain = one('.project-page > main');
+  if (projectBreadcrumb && projectMain) {
+    const projectBackBar = doc.createElement('div');
+    projectBackBar.className = 'project-back-bar';
+    projectBreadcrumb.classList.add('wrap');
+    projectBackBar.append(projectBreadcrumb);
+    projectMain.before(projectBackBar);
+    doc.documentElement.classList.add('has-project-back-bar');
+  }
+
   // Volver a la página anterior del portfolio; una entrada directa vuelve al listado.
   all('[data-project-back]').forEach(link => link.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

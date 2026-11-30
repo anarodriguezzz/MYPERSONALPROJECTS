@@ -1,6 +1,6 @@
 /* Ajustes compartidos de composición y consistencia. */
 .menu-toggle { min-width: 44px; justify-content: center; }
-.page-intro { padding-block: 40px 28px; }
+.page-intro { padding-block: 20px 14px; }
 .page-intro .eyebrow { margin-bottom: 12px; }
 .home-projects { padding-top: 24px; }
 .work-heading { margin-bottom: 22px; }
@@ -125,4 +125,23 @@
 @media (prefers-reduced-motion: reduce) {
   .project-back svg, .back-to-top svg { transition: none; }
   .project-back:hover svg, .back-to-top:hover svg { transform: none; }
+}
+
+/* Fichas: Volver siempre visible bajo la cabecera principal.
+   Conserva la posición inicial, los márgenes y el estilo de las flechas. */
+html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 62px + 24px); }
+.has-project-back-bar .project-top { padding-block-start: 22px; }
+.project-back-bar {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 45;
+  background: var(--paper);
+  padding-top: 18px;
+}
+.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; }
+.project-back-bar .project-back { flex-shrink: 0; }
+.project-back-bar .breadcrumbs > span:last-child { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+@media print {
+  .project-back-bar { display: none; }
+  .has-project-back-bar .project-top { padding-block-start: 0; }
 }

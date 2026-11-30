@@ -1,53 +1,24 @@
-/* UX/UI: mismos colores, tipografía y márgenes que el portfolio. */
+/* UX/UI: usa project-heading, project-story, project-gallery-section y next-project
+   del CSS original. Solo se definen los elementos específicos de esta ficha. */
 .ux-card .card-media img { object-fit: contain; }
-.ux-collection-heading { align-items: start; gap: 48px; }
-.ux-collection-heading h1 { font-size: clamp(2.35rem, 3.8vw, 4rem); line-height: 1.12; }
-.ux-collection-heading .story-text { line-height: 1.65; align-self: end; }
-.ux-case-nav { display: flex; flex-wrap: wrap; gap: 8px 26px; padding-top: 14px; margin-top: 16px; border-top: 1px solid var(--line); font-size: .9rem; }
-.ux-case-nav a { display: inline-flex; gap: 7px; align-items: center; padding-block: 4px; }
+.ux-case-nav { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 24px; font-size: .9375rem; }
+.ux-case-nav a { display: inline-flex; gap: 7px; align-items: center; padding-block: 5px; }
 .ux-case-nav a:hover { color: var(--teal); }
-.ux-case { border-top: 1px solid var(--line); }
-.ux-case-surface { background: var(--surface); }
-.ux-case-inner { padding-block: 25px 32px; }
-.ux-case-header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 12px; }
-.ux-case-header h2 { font-size: clamp(1.8rem, 2.7vw, 2.55rem); line-height: 1.15; }
-.ux-case-links { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+.ux-case-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
 .ux-external { gap: 7px; }
 .ux-pending { font-size: .875rem; color: var(--muted); }
-.ux-case-copy { max-width: 1000px; margin-bottom: 20px; }
-.ux-project .story-text { font-size: .975rem; line-height: 1.65; }
-.ux-project .story-text p + p { margin-top: .5em; }
-/* Las dos traducciones se intercalan en el HTML: sin margen extra al empezar. */
-html[lang='en'] .ux-project .story-text p[data-lang='en']:nth-child(2) { margin-top: 0; }
-.ux-media { width: min(100%, 980px); margin-inline: auto; }
-.ux-media .gallery-image-link { background: #f2f2f2; }
-.ux-media img { display: block; width: 100%; height: auto; }
-.ux-media h3 { font-size: 1.18rem; line-height: 1.3; letter-spacing: -.025em; }
-.ux-gallery-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 12px; }
-.ux-gallery-head .gallery-toolbar { margin: 0; padding: 0; border: 0; }
-.ux-media .media-blocks.uniform-gallery[data-photo-grid] { gap: 12px; }
-.ux-process + .ux-process { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-.ux-process .story-text { margin-top: 6px; }
-.ux-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; align-items: start; }
+.ux-media { max-width: 980px; }
+.ux-gallery-toolbar { justify-content: space-between; margin-top: 32px; }
+.ux-gallery-toolbar h3 { font-size: 1.4rem; }
+.ux-process + .ux-process { margin-top: 32px; }
+.ux-process:first-child .ux-process-copy { border-top: 0; padding-top: 0; }
+.ux-process:last-child .ux-process-copy { padding-bottom: 0; }
 .ux-pair .gallery-image-link { aspect-ratio: 16 / 10; }
 .ux-pair .gallery-image-link img { height: 100%; object-fit: contain; }
-.ux-media figcaption { margin-top: 7px; font-size: .82rem; color: var(--muted); line-height: 1.5; }
-.ux-next-band { background: var(--wash); border-top: 1px solid var(--line); }
-.ux-next-band .next-project { padding-block: 26px 30px; }
-.ux-next-band .next-project-image { background: var(--surface); }
-@media (max-width: 900px) {
-  .ux-collection-heading { gap: 16px; }
-}
+.ux-media figcaption { margin-top: 15px; font-size: .875rem; line-height: 1.8; color: var(--muted); }
 @media (max-width: 680px) {
-  .ux-collection-heading h1 { font-size: clamp(2.1rem, 7.8vw, 3.1rem); }
-  .ux-case-nav { gap: 5px 16px; margin-top: 12px; padding-top: 10px; }
-  .ux-case-inner { padding-block: 20px 24px; }
-  .ux-case-header { margin-bottom: 9px; }
-  .ux-case-copy { margin-bottom: 16px; }
-  .ux-project .story-text { font-size: .95rem; }
-  .ux-pair { grid-template-columns: 1fr; gap: 12px; }
-  .ux-media .media-blocks.uniform-gallery[data-photo-grid] { gap: 7px; }
-  .ux-gallery-head { gap: 3px; }
-  .ux-gallery-head h3 { font-size: 1.05rem; }
-  .ux-case-links { gap: 12px; }
+  .ux-case-nav { gap: 5px 16px; }
+  .ux-gallery-toolbar { margin-top: 24px; gap: 8px; flex-wrap: wrap; }
+  .ux-gallery-toolbar h3 { font-size: 1.2rem; }
+  .ux-process + .ux-process { margin-top: 24px; }
 }
