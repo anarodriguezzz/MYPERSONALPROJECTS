@@ -1,0 +1,47 @@
+/* UX/UI: amplía el portfolio sin alterar los estilos de los proyectos originales. */
+.ux-existing-grid:not(:has(.project-card:not([hidden]))), .ux-archive:not(:has(.project-card:not([hidden]))) { display: none; }
+.ux-archive { border-top: 1px solid var(--line); padding-top: 25px; }
+.ux-existing-grid:not(:has(.project-card:not([hidden]))) + .ux-archive { border-top: 0; padding-top: 0; }
+.ux-archive-intro { display: grid; grid-template-columns: 1fr 2.3fr; gap: 56px; padding-block: 0 25px; }
+.ux-archive-intro h2, .ux-visual-title h2 { font-size: 1.6rem; }
+.ux-card .card-media img { object-fit: contain; }
+.ux-project .project-summary { min-width: 0; }
+.ux-project .project-facts { gap: 18px 24px; }
+.ux-project .project-story { padding-block: 25px 28px; }
+.ux-project .ux-external { margin-top: 14px; }
+.ux-visual-section, .ux-detail-section { padding-block: 24px 32px; }
+.ux-visual-title { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.ux-visual-title .ux-external { margin-top: 0; }
+.ux-visual-grid { display: grid; gap: 20px; }
+.ux-visual-grid .gallery-image-link { background: #f2f2f2; }
+.ux-visual-grid .gallery-image-link img { display: block; width: 100%; height: auto; }
+.ux-visual-grid .gallery-image-link img[src$="shemoves-visual.webp"] { width: auto; max-width: 100%; max-height: 640px; margin-inline: auto; }
+.ux-interface-grid .gallery-image-link { background: #f2f2f2; }
+.ux-project .ux-caption { font-size: .875rem; color: var(--muted); line-height: 1.5; margin-top: 9px; }
+.ux-web-link { padding-top: 6px; }
+@media (max-width: 680px) {
+  .ux-archive-intro { grid-template-columns: 1fr; gap: 12px; }
+  .ux-project .project-story { padding-block: 23px 26px; }
+  .ux-visual-title { margin-bottom: 14px; }
+  .ux-visual-grid { gap: 16px; }
+}
+.ux-project .ux-external { gap: 7px; }
+
+/* Una sola ficha de UX/UI, con tres casos de estudio. */
+.ux-collection-heading { align-items: start; }
+.ux-collection-heading h1 { font-size: clamp(2.4rem, 3.8vw, 4.1rem); line-height: 1.12; }
+.ux-collection-summary { display: block; }
+.ux-case-nav { display: flex; flex-wrap: wrap; gap: 12px 30px; border-top: 1px solid var(--line); padding-block: 18px 4px; margin-top: 24px; }
+.ux-case-nav .text-link { font-size: .9375rem; gap: 9px; }
+.ux-case { scroll-margin-top: 105px; }
+.ux-case-top { padding-block: 26px 26px; border-top: 1px solid var(--line); }
+.ux-case-heading h2 { font-size: clamp(2rem, 3.2vw, 3.2rem); line-height: 1.12; }
+.ux-case-heading .eyebrow { margin-bottom: 12px; }
+.ux-case .project-story h3, .ux-case .ux-visual-title h3 { font-size: 1.6rem; font-weight: 500; line-height: 1.24; }
+.ux-case + .ux-case { margin-top: 16px; }
+@media (max-width: 680px) {
+  .ux-case-nav { gap: 10px 24px; margin-top: 15px; padding-top: 12px; }
+  .ux-case { scroll-margin-top: 80px; }
+  .ux-case-top { padding-block: 20px; }
+  .ux-case .project-story h3, .ux-case .ux-visual-title h3 { font-size: 1.35rem; }
+}
