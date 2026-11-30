@@ -136,12 +136,22 @@ html.has-project-back-bar { scroll-padding-top: calc(var(--header-height) + 69px
   top: var(--header-height);
   z-index: 45;
   background: var(--paper);
-  padding-top: 12px;
+  padding-top: 10px;
 }
-.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.project-back-bar .breadcrumbs { margin-bottom: 0; flex-wrap: nowrap; min-height: 44px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .project-back-bar .project-back { flex-shrink: 0; }
 .project-back-bar .breadcrumbs > span:last-child { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media print {
   .project-back-bar { display: none; }
   .has-project-back-bar .project-top { padding-block-start: 0; }
+}
+
+.project-back-bar .project-next-link {
+    margin-inline-start: auto;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.project-back-bar .project-next-link:hover svg {
+    transform: translateX(3px);
 }

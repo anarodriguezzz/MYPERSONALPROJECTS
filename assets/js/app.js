@@ -88,6 +88,17 @@
     const projectBackBar = doc.createElement('div');
     projectBackBar.className = 'project-back-bar';
     projectBreadcrumb.classList.add('wrap');
+    const nextProject = one('.next-project a.pill');
+    if (nextProject) {
+        const nextLink = nextProject.cloneNode(true);
+        nextLink.className = 'project-back project-next-link';
+
+        nextLink.insertAdjacentHTML('beforeend',
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>'
+        );
+
+        projectBreadcrumb.append(nextLink);
+    }
     projectBackBar.append(projectBreadcrumb);
     projectMain.before(projectBackBar);
     doc.documentElement.classList.add('has-project-back-bar');
