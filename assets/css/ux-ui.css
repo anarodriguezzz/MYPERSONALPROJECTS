@@ -1,7 +1,15 @@
 /* UX/UI: usa project-heading, project-story, project-gallery-section y next-project
    del CSS original. Solo se definen los elementos específicos de esta ficha. */
 .ux-card .card-media { background: white; }
-.ux-card .card-media img { object-fit: contain; }
+.ux-card .card-media img {
+    object-fit: contain;
+    transform: scale(1.20);
+}
+
+.ux-card .card-link:hover .card-media img:first-child,
+.ux-card .card-link:hover .card-media .rollover {
+    transform: scale(1.20);
+}
 /* Solo las galerias UX: el fondo neutro respeta los documentos originales. */
 .ux-project .project-gallery-section .gallery-image-link { background: #fff; }
 .ux-case + .ux-case { padding-top: clamp(24px, 3vw, 40px); }
