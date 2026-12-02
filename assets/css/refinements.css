@@ -288,13 +288,13 @@ body[data-title-en^="Material Girl"] .video-block {
 }
 
 .profile-sidebar .cv-button {
-    background: var(--teal);
-    border-color: var(--teal);
+    background: var(--ink);
+    color: var(--paper);
 }
 
 .profile-sidebar .cv-button:hover {
-    background: var(--ink);
-    color: var(--paper);
+    background: var(--teal);
+    border-color: var(--teal);
 }
 
 .profile-sidebar .linkedin-button {
